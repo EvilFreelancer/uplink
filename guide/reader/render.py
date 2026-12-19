@@ -101,7 +101,7 @@ def header(filename, english):
              ('screenshots', 'Снимки', 'Screenshots')]
     items = ''.join(f'<a href="{page}.html">{en if english else ru}</a>' for page, ru, en in links)
     return f'''<header class="reader-bar"><div class="reader-wrap">
-<a class="logo" href="../index.html"><img src="{assets}/mark.svg" alt="" width="37" height="36"><img src="{assets}/title.svg" width="107" height="20" alt="Uplink"></a>
+<a class="logo" href="../index.html"><img src="{assets}/title.svg" width="107" height="20" alt="Uplink"></a>
 <nav aria-label="{nav}">{items}</nav>
 <a class="source-link" href="../index.html#code">&lt;/&gt; {code}</a>
 {languages(filename, english)}

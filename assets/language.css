@@ -1,10 +1,8 @@
-.brand,.logo{gap:10px;flex:none}
-:is(.brand,.logo) img{margin:0;border-radius:0}
-:is(.brand,.logo) img:first-child{width:37px}
+.brand,.logo{flex:none;min-height:40px}
+:is(.brand,.logo) img{margin:0}
 @media(max-width:670px){
  .reader-wrap{width:89%}
- :is(.brand,.logo) img:first-child{width:27px}
- :is(.brand,.logo) img:last-child{width:90px}
+ :is(.brand,.logo) img{width:90px}
 }
 .languages{display:inline-flex;flex:none;align-items:stretch;background:#020c3f;border:1px solid #5677cd;border-radius:3px;font:500 13px/1 Ubuntu,Arial,sans-serif}
 .languages>*{display:grid;place-items:center;min-height:36px;width:39px}
@@ -25,6 +23,5 @@
  .reader-wrap{gap:4px}.reader-wrap .menu-button{padding:7px}
 }
 @media(max-width:350px){
- :is(.brand,.logo) img:last-child{width:76px}
  .languages>*{width:30px}
 }
