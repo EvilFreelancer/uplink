@@ -1,0 +1,4 @@
+08-without-visit.usr SHA-256 1f437e2e9ff2e684c77f2b8d7f5e3bd6b1dc4284d2e7a5f015dcb1b56b78c573
+LOAD date=23:15.41, 19 April 2010 act=2 scene=1 loyalty=0 rev=1.00 faith=0.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x0
+CONTROL date=07:10.41, 5 June 2010 act=6 scene=1 loyalty=0 rev=3.00 faith=2.20 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x0
+LAB OK

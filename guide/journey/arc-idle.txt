@@ -1,0 +1,27 @@
+05-fork.usr SHA-256 8ae6c0f2ade67ff17c44980e7768374cdcc8449e3bd5ffa7cb68ec6479358c18
+LOAD date=08:54.19, 18 April 2010 act=2 scene=3 loyalty=0 rev=1.00 faith=0.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x0
+FORK maiden=1 welcome=1 counteroffer=1 gateway_revelation=1 version=1.00
+ACTION RunRevelation Maiden Flight, target=Arunmor Internal Services Machine version=1.00
+ACTION Message::Send to internal@ARC.net, body=Test run Revelation Version 1.0, attachment=none
+chosen date=08:55.19, 18 April 2010 act=2 scene=4 loyalty=-1 rev=1.00 faith=0.10 infected=1 busted=0 failed=0 uncontrolled=0 completed=0x20
+MISSION offered Darwin
+act4-6 date=07:25.19, 30 April 2010 act=4 scene=7 loyalty=-1 rev=1.00 faith=0.10 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x20
+MISSION offered SaveItForTheJury
+act4-7 date=15:35.19, 8 May 2010 act=4 scene=8 loyalty=-1 rev=1.00 faith=1.10 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x20
+MISSION offered ShinyHammer
+act4-8 date=01:45.19, 17 May 2010 act=4 scene=9 loyalty=-1 rev=1.00 faith=2.10 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x20
+MISSION offered GrandTour
+INVENTORY File_Copier version=1.00 size=1
+INVENTORY File_Deleter version=1.00 size=1
+INVENTORY Tutorial version=1.00 size=4
+INVENTORY Password_Breaker version=1.00 size=2
+INVENTORY Uplink test data version=1.00 size=6
+INVENTORY Revelation version=1.00 size=3
+INVENTORY Revelation_Tracker version=1.00 size=3
+INVENTORY Revelation version=1.00 size=3
+INVENTORY capacity=24 version_available=1
+final-start date=14:51.19, 27 May 2010 act=5 scene=2 loyalty=-1 rev=1.00 faith=4.10 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x20
+FINISH date=15:07.19, 27 May 2010 act=5 scene=6 loyalty=-1 rev=1.00 faith=4.10 infected=0 busted=1 failed=1 uncontrolled=0 completed=0x20
+OBITUARY For working for Andromeda Research Corporation
+RESULT final_complete=0 gameover=1
+LAB OK

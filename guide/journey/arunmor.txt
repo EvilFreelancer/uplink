@@ -1,0 +1,37 @@
+05-fork.usr SHA-256 8ae6c0f2ade67ff17c44980e7768374cdcc8449e3bd5ffa7cb68ec6479358c18
+LOAD date=08:54.19, 18 April 2010 act=2 scene=3 loyalty=0 rev=1.00 faith=0.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x0
+FORK maiden=1 welcome=1 counteroffer=1 gateway_revelation=1 version=1.00
+ACTION Message::Send to internal@Arunmor.net, body=I accept your counteroffer., attachment=Revelation
+chosen date=08:55.19, 18 April 2010 act=2 scene=4 loyalty=1 rev=1.00 faith=1.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x1
+MISSION offered Tracer
+act4-1 date=12:20.19, 26 April 2010 act=4 scene=1 loyalty=1 rev=1.00 faith=1.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x1
+ACTION RunRevelationTracer target=ARC Internal Services Machine
+ACTION Message::Send to internal@Arunmor.net, body=Perform a covert installation of a Tracer, attachment=none
+ACT4 COMPLETE date=12:21.19, 26 April 2010 act=4 scene=1 loyalty=1 rev=1.00 faith=2.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x3
+MISSION offered TakeMeToYourLeader
+act4-2 date=23:26.19, 4 May 2010 act=4 scene=2 loyalty=1 rev=3.00 faith=2.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x3
+MISSION offered ARCInfiltration
+act4-3 date=06:36.19, 13 May 2010 act=4 scene=3 loyalty=1 rev=3.00 faith=1.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x3
+MISSION offered CounterAttack
+final-start date=12:47.19, 27 May 2010 act=5 scene=2 loyalty=1 rev=3.00 faith=0.20 infected=3 busted=0 failed=0 uncontrolled=0 completed=0x3
+ACTION RunFaith target=364.120.532.553 version=0.20 attempt=1 busted=0
+ACTION RunFaith target=364.120.532.553 version=0.20 attempt=2 busted=0
+ACTION RunFaith target=364.120.532.553 version=0.20 attempt=3 busted=0
+ACTION RunFaith target=589.579.923.551 version=0.20 attempt=1 busted=0
+ACTION RunFaith target=210.801.671.140 version=0.20 attempt=1 busted=0
+ACTION RunFaith target=364.120.532.553 version=0.20 attempt=1 busted=0
+ACTION RunFaith target=282.602.331.775 version=0.20 attempt=1 busted=0
+ACTION RunFaith target=282.602.331.775 version=0.20 attempt=2 busted=0
+ACTION RunFaith target=624.36.105.192 version=0.20 attempt=1 busted=0
+ACTION RunFaith target=624.36.105.192 version=0.20 attempt=2 busted=0
+ACTION RunFaith target=624.36.105.192 version=0.20 attempt=3 busted=0
+ACTION RunFaith target=964.61.13.583 version=0.20 attempt=1 busted=0
+ACTION RunFaith target=934.382.151.389 version=0.20 attempt=1 busted=0
+ACTION RunFaith target=934.382.151.389 version=0.20 attempt=2 busted=0
+ACTION RunFaith target=311.952.134.661 version=0.20 attempt=1 busted=0
+ACTION RunFaith target=388.238.250.204 version=0.20 attempt=1 busted=0
+ACTION RunFaith target=186.724.183.816 version=0.20 attempt=1 busted=1
+FINISH date=12:59.19, 27 May 2010 act=5 scene=5 loyalty=1 rev=3.00 faith=0.20 infected=0 busted=1 failed=0 uncontrolled=0 completed=0x13
+RESULT final_complete=1 gameover=0
+final-won date=12:59.19, 27 May 2010 act=5 scene=5 loyalty=1 rev=3.00 faith=0.20 infected=0 busted=1 failed=0 uncontrolled=0 completed=0x13
+LAB OK

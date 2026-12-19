@@ -1,0 +1,55 @@
+05-fork.usr SHA-256 8ae6c0f2ade67ff17c44980e7768374cdcc8449e3bd5ffa7cb68ec6479358c18
+LOAD date=08:54.19, 18 April 2010 act=2 scene=3 loyalty=0 rev=1.00 faith=0.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x0
+FORK maiden=1 welcome=1 counteroffer=1 gateway_revelation=1 version=1.00
+ACTION RunRevelation Maiden Flight, target=Arunmor Internal Services Machine version=1.00
+ACTION Message::Send to internal@ARC.net, body=Test run Revelation Version 1.0, attachment=none
+chosen date=08:55.19, 18 April 2010 act=2 scene=4 loyalty=-1 rev=1.00 faith=0.10 infected=1 busted=0 failed=0 uncontrolled=0 completed=0x20
+MISSION offered Darwin
+act4-6 date=07:25.19, 30 April 2010 act=4 scene=7 loyalty=-1 rev=1.00 faith=0.10 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x20
+ACTION Darwin: copied Darw-DARWIN 0.dat from Darwin Research Associates Local Area Network to ARC File Server, simulated in-game decrypter
+ACTION Darwin: copied Darw-DARWIN 1.dat from Darwin Research Associates Local Area Network to ARC File Server, simulated in-game decrypter
+ACTION Darwin: copied Darw-DARWIN 2.dat from Darwin Research Associates Local Area Network to ARC File Server, simulated in-game decrypter
+ACTION Darwin: copied Darw-DARWIN 3.dat from Darwin Research Associates Local Area Network to ARC File Server, simulated in-game decrypter
+ACTION Darwin: copied Darw-DARWIN 4.dat from Darwin Research Associates Local Area Network to ARC File Server, simulated in-game decrypter
+ACTION Darwin: copied Darw-DARWIN 5.dat from Darwin Research Associates Local Area Network to ARC File Server, simulated in-game decrypter
+ACTION Darwin: copied Darw-DARWIN 6.dat from Darwin Research Associates Local Area Network to ARC File Server, simulated in-game decrypter
+ACTION Darwin: copied Darw-DARWIN 7.dat from Darwin Research Associates Local Area Network to ARC File Server, simulated in-game decrypter
+ACTION Darwin: copied Darw-DARWIN 8.dat from Darwin Research Associates Local Area Network to ARC File Server, simulated in-game decrypter
+ACTION Message::Send to internal@ARC.net, body=Steal vital Research into Digitial Life Forms, attachment=none
+ACT4 COMPLETE date=07:26.19, 30 April 2010 act=4 scene=7 loyalty=-1 rev=3.00 faith=0.10 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x60
+MISSION offered SaveItForTheJury
+act4-7 date=15:31.19, 8 May 2010 act=4 scene=8 loyalty=-1 rev=3.00 faith=1.10 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x60
+MISSION offered ShinyHammer
+act4-8 date=03:41.19, 17 May 2010 act=4 scene=9 loyalty=-1 rev=3.00 faith=2.10 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x60
+MISSION offered GrandTour
+INVENTORY File_Copier version=1.00 size=1
+INVENTORY File_Deleter version=1.00 size=1
+INVENTORY Tutorial version=1.00 size=4
+INVENTORY Password_Breaker version=1.00 size=2
+INVENTORY Uplink test data version=1.00 size=6
+INVENTORY Revelation version=1.00 size=3
+INVENTORY Revelation_Tracker version=1.00 size=3
+INVENTORY Revelation version=3.00 size=3
+INVENTORY capacity=24 version_available=1
+final-start date=14:47.19, 27 May 2010 act=5 scene=2 loyalty=-1 rev=3.00 faith=4.10 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x60
+ACTION RunRevelation Grand Tour target=Digi Inc Internal Services Machine version=3.00
+ACTION RunRevelation Grand Tour target=Digi Inc Central Mainframe version=3.00
+ACTION RunRevelation Grand Tour target=AM-core Industries Internal Services Machine version=3.00
+ACTION RunRevelation Grand Tour target=AM-core Industries Central Mainframe version=3.00
+ACTION RunRevelation Grand Tour target=Diagnostic Networks Internal Services Machine version=3.00
+ACTION RunRevelation Grand Tour target=Diagnostic Networks Central Mainframe version=3.00
+ACTION RunRevelation Grand Tour target=Centura Networks Internal Services Machine version=3.00
+ACTION RunRevelation Grand Tour target=Centura Networks Central Mainframe version=3.00
+ACTION RunRevelation Grand Tour target=Broadband Labs Internal Services Machine version=3.00
+ACTION RunRevelation Grand Tour target=Broadband Labs Central Mainframe version=3.00
+ACTION RunRevelation Grand Tour target=Alpha Microsystems Internal Services Machine version=3.00
+ACTION RunRevelation Grand Tour target=ARC Internal Services Machine version=3.00
+ACTION RunRevelation Grand Tour target=ARC Central Mainframe version=3.00
+ACTION RunRevelation Grand Tour target=Bridge Developments Internal Services Machine version=3.00
+ACTION RunRevelation Grand Tour target=Bridge Developments Central Mainframe version=3.00
+ACTION RunRevelation Grand Tour target=Arunmor Internal Services Machine version=3.00
+threshold date=14:55.19, 27 May 2010 act=5 scene=5 loyalty=-1 rev=3.00 faith=4.10 infected=21 busted=0 failed=0 uncontrolled=1 completed=0x60
+FINISH date=14:56.19, 27 May 2010 act=5 scene=7 loyalty=-1 rev=3.00 faith=4.10 infected=23 busted=0 failed=0 uncontrolled=1 completed=0x260
+OBITUARY An outbreak of the Revelation virus forced
+RESULT final_complete=1 gameover=1
+LAB OK

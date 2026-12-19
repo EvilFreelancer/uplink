@@ -1,0 +1,17 @@
+05-fork.usr SHA-256 8ae6c0f2ade67ff17c44980e7768374cdcc8449e3bd5ffa7cb68ec6479358c18
+LOAD date=08:54.19, 18 April 2010 act=2 scene=3 loyalty=0 rev=1.00 faith=0.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x0
+FORK maiden=1 welcome=1 counteroffer=1 gateway_revelation=1 version=1.00
+ACTION Message::Send to internal@Arunmor.net, body=I accept your counteroffer., attachment=Revelation
+chosen date=08:55.19, 18 April 2010 act=2 scene=4 loyalty=1 rev=1.00 faith=1.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x1
+MISSION offered Tracer
+act4-1 date=12:20.19, 26 April 2010 act=4 scene=1 loyalty=1 rev=1.00 faith=1.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x1
+MISSION offered TakeMeToYourLeader
+act4-2 date=20:30.19, 4 May 2010 act=4 scene=2 loyalty=1 rev=3.00 faith=1.00 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x1
+MISSION offered ARCInfiltration
+act4-3 date=08:40.19, 13 May 2010 act=4 scene=3 loyalty=1 rev=3.00 faith=0.20 infected=0 busted=0 failed=0 uncontrolled=0 completed=0x1
+MISSION offered CounterAttack
+final-start date=22:51.19, 27 May 2010 act=5 scene=2 loyalty=1 rev=3.00 faith=0.20 infected=3 busted=0 failed=0 uncontrolled=0 completed=0x1
+FINISH date=23:05.19, 27 May 2010 act=5 scene=7 loyalty=1 rev=3.00 faith=0.20 infected=20 busted=1 failed=0 uncontrolled=1 completed=0x1
+OBITUARY An outbreak of the Revelation virus forced
+RESULT final_complete=0 gameover=1
+LAB OK
