@@ -1,0 +1,24 @@
+# Publish only the curated guide. Local reference files and profiles stay private.
+/*
+!/.gitignore
+!/README.md
+!/guide/
+
+# Captures, generated test directories and native builds
+*.usr
+*.dat
+*.tmp
+*.zip
+*.log
+*.o
+*.exe
+*.so
+*.dll
+.env*
+__pycache__/
+*.pyc
+.DS_Store
+/guide/journey/engine/*/
+!/guide/journey/engine/gui/
+/guide/journey/engine/gui/*/
+/guide/journey/engine/uplink-lab
