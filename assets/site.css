@@ -22,8 +22,8 @@ header{position:sticky;z-index:5;top:0;background:linear-gradient(#072477,#03125
 .bar,nav,.brand,.git,.mobile,.btn,.actions,.sectionhead,.sectionhead a,.path div a,.filters,footer{display:flex;align-items:center}
 .bar{height:76px;justify-content:space-between;font-size:15px;font-weight:500}
 nav{gap:clamp(18px,3vw,42px);color:#f2f6ff}
-.git{gap:9px;padding:8px 14px;border:1px solid #5476cd;border-radius:2px;background:#030d4b}
-.git:hover,.btn:not(.primary):hover{background:#102976;border-color:var(--accent)}
+.git{gap:9px;padding-inline:14px}
+.btn:not(.primary):hover{background:#102976;border-color:var(--accent)}
 .git svg.small{width:15px;height:15px;color:#b4ceff}
 .mobile{display:none}
 .stage{overflow:hidden;background:radial-gradient(ellipse at 72% 29%,#07185280,transparent 53%),linear-gradient(#000 0%,var(--base) 90%);position:relative}
@@ -109,7 +109,7 @@ footer a{color:#d7e3ff}
  .wrap{width:91%}.actions .btn{padding:13px 15px;font-size:14px}.source{padding:20px;gap:16px}.source .icon{width:43px;height:43px;padding:7px}.intro{width:55%}.network{width:60%;right:-8%}.lead{width:89%}.path summary{padding:21px}.path .crest{right:18px;top:18px;width:36px;height:36px}.path>div{padding:0 21px 21px}.branches{gap:11px}.path em{min-height:6.4em}
 }
 @media (max-width:840px){
- html{scroll-padding-top:77px}.bar{height:64px;gap:14px}.git{margin-left:auto;border:0;padding:6px}.mobile{display:flex;padding:7px;border:1px solid #5978d5;border-radius:2px}
+ html{scroll-padding-top:77px}.bar{height:64px;gap:14px}.git{margin-left:auto;padding-inline:8px}.mobile{display:flex}
  nav{background:#030f51;position:absolute;left:0;top:100%;width:100%;padding:12px 5%;border-bottom:1px solid var(--line);display:grid;gap:0;grid-template-columns:repeat(3,1fr)}nav a{padding:11px 0}.bar:has(.mobile:not([hidden])) nav:not(.open){display:none}.bar:has(.mobile[hidden]){margin-bottom:112px}
  .hero{min-height:452px;padding:45px 0}.intro{width:61%}.intro h2{font-size:22px}.eyebrow{font-size:11px}.lead{font-size:15px;margin:13px 0 23px}.network{right:-10%;width:61%}.actions{gap:9px}.actions .btn{padding:11px;font-size:13px;gap:8px;min-height:45px}.source{display:block}.source .icon{margin-bottom:13px}.source>svg:last-child{right:17px;top:18px}.source small{padding:0}.section{padding-top:55px}.path em{min-height:0}.branches{grid-template-columns:1fr}.path strong{margin:7px 0}.path b{margin-top:14px}.diary{padding:26px;gap:20px;grid-template-columns:1fr;margin:50px auto}.chapters{gap:0 22px}.chapters a{gap:12px}.chapters h3{font-size:17px}.chapters svg{width:15px}footer p{flex-basis:100%}
 }

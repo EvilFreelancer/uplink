@@ -48,8 +48,8 @@ details{font-size:16px;border:1px solid #3055aa;background:linear-gradient(#0b20
 .reader-bar a{text-decoration:none;color:#f2f6ff}
 .reader-bar a:hover{color:var(--accent)}
 .reader-bar nav{gap:clamp(16px,2.4vw,36px)}
-.source-link,.menu-button{padding:9px 16px;border:1px solid #6584d5;background:#00062c66;color:white;border-radius:2px;white-space:nowrap}
-.menu-button{cursor:pointer;display:none;font:20px/1 Ubuntu,Arial,sans-serif;padding:9px}
+.source-link{display:flex;align-items:center;padding-inline:16px;white-space:nowrap}
+.menu-button{cursor:pointer;display:none;font:20px/1 Ubuntu,Arial,sans-serif}
 @supports (animation-timeline:scroll()){
  .reader-bar::after{content:'';position:absolute;inset:auto 0 -2px;height:3px;background:#86dfe4;transform-origin:left;animation:reading linear both;animation-timeline:scroll(root)}
  @keyframes reading{from{transform:scaleX(0)}to{transform:scaleX(1)}}
@@ -85,7 +85,7 @@ footer a:last-child{margin-left:auto}
 @media(max-width:840px){
  html{scroll-padding-top:80px}
  .reader-wrap{min-height:64px;gap:10px;flex-wrap:wrap}
- .source-link{margin-left:auto;font-size:14px;padding:7px}
+ .source-link{margin-left:auto;font-size:14px;padding-inline:7px}
  .reader-bar nav{display:grid;grid-template-columns:repeat(2,1fr);gap:0;order:4;flex-basis:100%}
  .reader-bar nav a{padding:10px 5px}
  .menu-button:not([hidden]){display:block}
