@@ -1,8 +1,35 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>09. Четыре месяца без заказов от игрока · Uplink</title><link rel="stylesheet" href="style.css"><link rel="icon" href="../assets/mark.svg"><meta name="description" content="26 апреля 2010 года в 16 часов Alex Bailey взял у Enzyme Tech. заказ на исходный код конкурента. В 20 часов он приступил к работе. В ту же минуту вышла заметка &quot;Two…"><meta property="og:title" content="09. Четыре месяца без заказов от игрока"><meta property="og:description" content="26 апреля 2010 года в 16 часов Alex Bailey взял у Enzyme Tech. заказ на исходный код конкурента. В 20 часов он приступил к работе. В ту же минуту вышла заметка &quot;Two…"><meta property="og:type" content="article"><meta property="og:image" content="https://evilfreelancer.github.io/uplink/assets/cover.jpg"><meta property="og:url" content="https://evilfreelancer.github.io/uplink/guide/09-observation.html"><meta name="twitter:card" content="summary_large_image"></head><body><nav><a class="home" href="../index.html">UPLINK</a><a href="index.html">Оглавление</a><a href="12-playthrough.html">Дневник</a><a href="09-observation.html">120 суток</a><a href="screenshots.html">Снимки</a><a href="11-archive.html">Источники</a></nav><main><h1>09. Четыре месяца без заказов от игрока</h1><details><summary>На этой странице</summary><a href="#s0">Как связаны два преступления и два ареста</a><a href="#s1">Что успело измениться</a><a href="#s2">Развязка без участия игрока</a><a href="#s3">Метод и границы опыта</a></details>
-<p>26 апреля 2010 года в 16 часов Alex Bailey взял у Enzyme Tech. заказ на исходный код конкурента. В 20 часов он приступил к работе. В ту же минуту вышла заметка "Two years of software development - stolen". В ней фигурировала Alpha Microsystems. Через десять игровых дней уже эта компания заплатила бы за имя похитителя. Её заказ забрал Andrew Barsby. В 18 часов 6 мая он принялся за дело, в 21:05 того же дня в газете появился заголовок "Experienced computer hacker finally caught". Арестован Alex Bailey.</p>
-<p>В этой истории я не принимал ни одного задания. Установить участников позволила запись внутренних событий. В открытом игроку газетном заголовке нет всей этой информации.</p>
-<h2 id="s0">Как связаны два преступления и два ареста</h2>
-<div class="sc"><table>
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Четыре месяца без заказов игрока · Uplink</title>
+<meta name="description" content="26 апреля в четыре часа дня агент Alex Bailey взял заказ на кражу исходников. Через четыре часа в газете написали о пропаже в Alpha Microsystems. Через десять дней Bailey арестовали."><meta property="og:description" content="26 апреля в четыре часа дня агент Alex Bailey взял заказ на кражу исходников. Через четыре часа в газете написали о пропаже в Alpha Microsystems. Через десять дней Bailey арестовали.">
+<meta property="og:title" content="Четыре месяца без заказов игрока"><meta property="og:type" content="article">
+<meta property="og:image" content="https://evilfreelancer.github.io/uplink/assets/cover.jpg">
+<meta property="og:url" content="https://evilfreelancer.github.io/uplink/guide/09-observation.html">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../assets/mark.svg">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="screens.css">
+<script defer src="reader.js"></script><script defer src="screens.js"></script>
+</head><body><header class="reader-bar"><div class="reader-wrap">
+<a class="logo" href="../index.html"><img src="../assets/mark.svg" alt="" width="37" height="36"><img src="../assets/title.svg" width="107" height="20" alt="Uplink"></a>
+<nav aria-label="Разделы сайта"><a href="index.html">Энциклопедия</a><a href="02-story.html">Сюжет</a><a href="09-observation.html">120 суток</a><a href="12-playthrough.html">Дневник</a><a href="screenshots.html">Снимки</a></nav>
+<a class="source-link" href="../index.html#code">&lt;/&gt; Код</a>
+<button type="button" class="menu-button" aria-expanded="false" aria-label="Меню" hidden>☰</button>
+</div></header>
+<main><div class="chapter"><a href="index.html">Энциклопедия</a> / Глава 09 из 12 · Спойлеры</div>
+<h1>Четыре месяца без заказов игрока</h1>
+<p>26 апреля в четыре часа дня агент Alex Bailey взял заказ на кражу исходников. Через четыре часа в газете написали о пропаже в Alpha Microsystems. Через десять дней Bailey арестовали.</p>
+<p>Всё это время игрок не брал заказов. В его распоряжении была газета, но в ней не называли всех участников. Восстановить цепочку удалось по журналу этой партии.</p>
+<details class="toc"><summary>На этой странице</summary><a href="#s0">Кто выдал похитителя</a><a href="#s1">Что изменилось за 120 суток</a><a href="#s2">Как закончилась история без агента WideTest</a><a href="#s3">Что показывает эта партия</a></details>
+<details class="evidence" id="code-intro"><summary><span aria-hidden="true">&lt;/&gt;</span> Код и источники</summary>
+<div class="notes"><p>26 апреля 2010 года в 16 часов Alex Bailey взял у Enzyme Tech. заказ на исходный код конкурента. В 20 часов он приступил к работе. В ту же минуту вышла заметка "Two years of software development - stolen". В ней фигурировала Alpha Microsystems. Через десять игровых дней уже эта компания заплатила бы за имя похитителя. Её заказ забрал Andrew Barsby. В 18 часов 6 мая он принялся за дело, в 21:05 того же дня в газете появился заголовок "Experienced computer hacker finally caught". Арестован Alex Bailey.</p>
+<p>В этой истории я не принимал ни одного задания. Установить участников позволила запись внутренних событий. В открытом игроку газетном заголовке нет всей этой информации.</p></div>
+</details>
+<h2 id="s0">Кто выдал похитителя</h2>
+<p>Исходники понадобились Enzyme Tech. Вечером в день кражи газета оценила пропажу в два года работы. Теперь заказчиком стала сама пострадавшая компания. Она искала человека, который забрал файлы.</p>
+<p>6 мая в шесть вечера за расследование взялся Andrew Barsby. В 21:05 лента сообщила об аресте Bailey. На следующий день из той же Alpha Microsystems опять украли исходники. Газета повторила заголовок слово в слово, но второй заказ разместила Media Systems, а исполнил его Duncan Hackett.</p>
+<p>Похожее дело заняло почти месяц. 19 апреля Paul Tothill похитил научную документацию Video Industries по заказу UniNet. Пострадавшие наняли Paul Blake. Вечером 14 мая за решёткой оказался Tothill.</p>
+<details class="evidence" id="code-0"><summary><span aria-hidden="true">&lt;/&gt;</span> Код и источники</summary>
+<div class="notes"><div class="sc"><table>
 <thead>
 <tr>
 <th>Звено</th>
@@ -12,30 +39,32 @@
 </thead>
 <tbody>
 <tr>
-<td>Работу забирает агент</td>
-<td><a href="events.html#L199">26 апреля, Alex Bailey, Enzyme Tech.</a></td>
-<td><a href="events.html#L147">19 апреля, Paul Tothill, UniNet Plc</a></td>
+<td data-label="Звено">Работу забирает агент</td>
+<td data-label="Дело Alpha Microsystems"><a href="events.html#L199">26 апреля, Alex Bailey, Enzyme Tech.</a></td>
+<td data-label="Дело Video Industries"><a href="events.html#L147">19 апреля, Paul Tothill, UniNet Plc</a></td>
 </tr>
 <tr>
-<td>Статья о похищении</td>
-<td><a href="events.html#L201">Исходники, адрес 253.410.6.721</a></td>
-<td><a href="events.html#L149">Научная документация, адрес 55.641.115.616</a></td>
+<td data-label="Звено">Статья о похищении</td>
+<td data-label="Дело Alpha Microsystems"><a href="events.html#L201">Исходники, адрес 253.410.6.721</a></td>
+<td data-label="Дело Video Industries"><a href="events.html#L149">Научная документация, адрес 55.641.115.616</a></td>
 </tr>
 <tr>
-<td>Компания заказывает расследование</td>
-<td><a href="events.html#L262">6 мая, Andrew Barsby, цель Alex Bailey</a></td>
-<td><a href="events.html#L314">14 мая, Paul Blake, цель Paul Tothill</a></td>
+<td data-label="Звено">Компания заказывает расследование</td>
+<td data-label="Дело Alpha Microsystems"><a href="events.html#L262">6 мая, Andrew Barsby, цель Alex Bailey</a></td>
+<td data-label="Дело Video Industries"><a href="events.html#L314">14 мая, Paul Blake, цель Paul Tothill</a></td>
 </tr>
 <tr>
-<td>Новость об аресте</td>
-<td><a href="events.html#L265">6 мая, 21:05, Alex Bailey и тот же адрес</a></td>
-<td><a href="events.html#L316">14 мая, 20:05, Paul Tothill и тот же адрес</a></td>
+<td data-label="Звено">Новость об аресте</td>
+<td data-label="Дело Alpha Microsystems"><a href="events.html#L265">6 мая, 21:05, Alex Bailey и тот же адрес</a></td>
+<td data-label="Дело Video Industries"><a href="events.html#L316">14 мая, 20:05, Paul Tothill и тот же адрес</a></td>
 </tr>
 </tbody>
 </table></div>
 <p>Это вымышленные адреса Uplink. Я сверял не одно время, а ещё названия компаний, имена фигурантов и адреса. На этапе создания задания игра записывает в него имя и машину. Когда агент завершает расследование, код читает цель из <code>completionA</code>, машину из первой ссылки и передаёт их обработчику последствий. Для юридического преследования он может назначить событие ареста через три часа. В журнале прошло три часа и пять минут. Планировщик требует, чтобы текущее время было <strong>позже</strong> назначенного, а наблюдатель двигал его с шагом в пять минут. Это объясняет добавочную пятиминутку в опыте. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/missiongenerator.cpp#L2420-L2454">Создание</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/consequencegenerator.cpp#L630-L658">результат</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/consequencegenerator.cpp#L218-L245">арест</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/game/data/data.h#L364">интервал</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/scheduler/eventscheduler.cpp#L125-L162">строгое сравнение</a>.</p>
-<p>Уже на следующий день после ареста Bailey в той же Alpha Microsystems опять крадут код. <a href="events.html#L271">7 мая, строки 271-273</a> называют Duncan Hackett, заказчика Media Systems и тот же адрес. Два одинаковых заголовка скрывают двух разных исполнителей. Такой эпизод можно показать в обзоре без объяснения всех таблиц вероятностей.</p>
-<h2 id="s1">Что успело измениться</h2>
+<p>Уже на следующий день после ареста Bailey в той же Alpha Microsystems опять крадут код. <a href="events.html#L271">7 мая, строки 271-273</a> называют Duncan Hackett, заказчика Media Systems и тот же адрес. Два одинаковых заголовка скрывают двух разных исполнителей. Такой эпизод можно показать в обзоре без объяснения всех таблиц вероятностей.</p></div>
+</details>
+<h2 id="s1">Что изменилось за 120 суток</h2>
+<p>В мире Uplink месяц длится ровно 30 дней. За четыре месяца из 30 агентов 29 хотя бы раз взяли работу. Чаще всего им поручали украсть или удалить файлы.</p>
 <div class="sc"><table>
 <thead>
 <tr>
@@ -51,54 +80,124 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: right;"><a href="days.html#L2">0</a></td>
-<td>24 марта</td>
-<td style="text-align: right;">48</td>
-<td style="text-align: right;">11</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">3 000</td>
-<td style="text-align: right;">1</td>
+<td data-label="Сутки" style="text-align: right;">0</td>
+<td data-label="Игровая дата">24 марта</td>
+<td data-label="Заказы на общей доске" style="text-align: right;">48</td>
+<td data-label="В ленте" style="text-align: right;">11</td>
+<td data-label="В тюрьме" style="text-align: right;">0</td>
+<td data-label="Погибли" style="text-align: right;">0</td>
+<td data-label="Деньги игрока" style="text-align: right;">3 000</td>
+<td data-label="Писем" style="text-align: right;">1</td>
 </tr>
 <tr>
-<td style="text-align: right;"><a href="days.html#L32">30</a></td>
-<td>24 апреля</td>
-<td style="text-align: right;">40</td>
-<td style="text-align: right;">35</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">2 700</td>
-<td style="text-align: right;">4</td>
+<td data-label="Сутки" style="text-align: right;">30</td>
+<td data-label="Игровая дата">24 апреля</td>
+<td data-label="Заказы на общей доске" style="text-align: right;">40</td>
+<td data-label="В ленте" style="text-align: right;">35</td>
+<td data-label="В тюрьме" style="text-align: right;">0</td>
+<td data-label="Погибли" style="text-align: right;">1</td>
+<td data-label="Деньги игрока" style="text-align: right;">2 700</td>
+<td data-label="Писем" style="text-align: right;">4</td>
 </tr>
 <tr>
-<td style="text-align: right;"><a href="days.html#L62">60</a></td>
-<td>24 мая</td>
-<td style="text-align: right;">22</td>
-<td style="text-align: right;">47</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">2 400</td>
-<td style="text-align: right;">6</td>
+<td data-label="Сутки" style="text-align: right;">60</td>
+<td data-label="Игровая дата">24 мая</td>
+<td data-label="Заказы на общей доске" style="text-align: right;">22</td>
+<td data-label="В ленте" style="text-align: right;">47</td>
+<td data-label="В тюрьме" style="text-align: right;">4</td>
+<td data-label="Погибли" style="text-align: right;">1</td>
+<td data-label="Деньги игрока" style="text-align: right;">2 400</td>
+<td data-label="Писем" style="text-align: right;">6</td>
 </tr>
 <tr>
-<td style="text-align: right;"><a href="days.html#L92">90</a></td>
-<td>24 июня</td>
-<td style="text-align: right;">18</td>
-<td style="text-align: right;">34</td>
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">2 100</td>
-<td style="text-align: right;">8</td>
+<td data-label="Сутки" style="text-align: right;">90</td>
+<td data-label="Игровая дата">24 июня</td>
+<td data-label="Заказы на общей доске" style="text-align: right;">18</td>
+<td data-label="В ленте" style="text-align: right;">34</td>
+<td data-label="В тюрьме" style="text-align: right;">5</td>
+<td data-label="Погибли" style="text-align: right;">1</td>
+<td data-label="Деньги игрока" style="text-align: right;">2 100</td>
+<td data-label="Писем" style="text-align: right;">8</td>
 </tr>
 <tr>
-<td style="text-align: right;"><a href="days.html#L122">120</a></td>
-<td>24 июля</td>
-<td style="text-align: right;">23</td>
-<td style="text-align: right;">23</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">1 800</td>
-<td style="text-align: right;">10</td>
+<td data-label="Сутки" style="text-align: right;">120</td>
+<td data-label="Игровая дата">24 июля</td>
+<td data-label="Заказы на общей доске" style="text-align: right;">23</td>
+<td data-label="В ленте" style="text-align: right;">23</td>
+<td data-label="В тюрьме" style="text-align: right;">6</td>
+<td data-label="Погибли" style="text-align: right;">1</td>
+<td data-label="Деньги игрока" style="text-align: right;">1 800</td>
+<td data-label="Писем" style="text-align: right;">10</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>278 попыток не означают 278 успешных дел.</strong> В 60 случаях от агента ждали изменения записи или поиска сведений. Игра снимала заказ с очереди, но не разыгрывала саму операцию. Для остальных заданий успех тоже не был гарантирован.</p>
+<p>За это время газета выпустила 119 новых заметок. К концу июля в ней можно было прочитать лишь 23 статьи с учётом старых. Старые заметки исчезали из ленты, а арестованные по-прежнему числились в тюрьме.</p>
+<p>И у самого игрока кое-что изменилось. Первого числа каждого месяца Uplink брала за обслуживание 300 кредитов. За четыре списания от стартовых 3 000 осталось 1 800. Это плата за членство, а не проценты по займу.</p>
+<details class="evidence" id="code-1"><summary><span aria-hidden="true">&lt;/&gt;</span> Код и источники</summary>
+<div class="notes"><div class="sc"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Сутки</th>
+<th>Игровая дата</th>
+<th style="text-align: right;">Заказы на общей доске</th>
+<th style="text-align: right;">В ленте</th>
+<th style="text-align: right;">В тюрьме</th>
+<th style="text-align: right;">Погибли</th>
+<th style="text-align: right;">Деньги игрока</th>
+<th style="text-align: right;">Писем</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Сутки" style="text-align: right;"><a href="days.html#L2">0</a></td>
+<td data-label="Игровая дата">24 марта</td>
+<td data-label="Заказы на общей доске" style="text-align: right;">48</td>
+<td data-label="В ленте" style="text-align: right;">11</td>
+<td data-label="В тюрьме" style="text-align: right;">0</td>
+<td data-label="Погибли" style="text-align: right;">0</td>
+<td data-label="Деньги игрока" style="text-align: right;">3 000</td>
+<td data-label="Писем" style="text-align: right;">1</td>
+</tr>
+<tr>
+<td data-label="Сутки" style="text-align: right;"><a href="days.html#L32">30</a></td>
+<td data-label="Игровая дата">24 апреля</td>
+<td data-label="Заказы на общей доске" style="text-align: right;">40</td>
+<td data-label="В ленте" style="text-align: right;">35</td>
+<td data-label="В тюрьме" style="text-align: right;">0</td>
+<td data-label="Погибли" style="text-align: right;">1</td>
+<td data-label="Деньги игрока" style="text-align: right;">2 700</td>
+<td data-label="Писем" style="text-align: right;">4</td>
+</tr>
+<tr>
+<td data-label="Сутки" style="text-align: right;"><a href="days.html#L62">60</a></td>
+<td data-label="Игровая дата">24 мая</td>
+<td data-label="Заказы на общей доске" style="text-align: right;">22</td>
+<td data-label="В ленте" style="text-align: right;">47</td>
+<td data-label="В тюрьме" style="text-align: right;">4</td>
+<td data-label="Погибли" style="text-align: right;">1</td>
+<td data-label="Деньги игрока" style="text-align: right;">2 400</td>
+<td data-label="Писем" style="text-align: right;">6</td>
+</tr>
+<tr>
+<td data-label="Сутки" style="text-align: right;"><a href="days.html#L92">90</a></td>
+<td data-label="Игровая дата">24 июня</td>
+<td data-label="Заказы на общей доске" style="text-align: right;">18</td>
+<td data-label="В ленте" style="text-align: right;">34</td>
+<td data-label="В тюрьме" style="text-align: right;">5</td>
+<td data-label="Погибли" style="text-align: right;">1</td>
+<td data-label="Деньги игрока" style="text-align: right;">2 100</td>
+<td data-label="Писем" style="text-align: right;">8</td>
+</tr>
+<tr>
+<td data-label="Сутки" style="text-align: right;"><a href="days.html#L122">120</a></td>
+<td data-label="Игровая дата">24 июля</td>
+<td data-label="Заказы на общей доске" style="text-align: right;">23</td>
+<td data-label="В ленте" style="text-align: right;">23</td>
+<td data-label="В тюрьме" style="text-align: right;">6</td>
+<td data-label="Погибли" style="text-align: right;">1</td>
+<td data-label="Деньги игрока" style="text-align: right;">1 800</td>
+<td data-label="Писем" style="text-align: right;">10</td>
 </tr>
 </tbody>
 </table></div>
@@ -106,12 +205,26 @@
 <p>За 120 суток 29 разных имён попали в 278 записей о выдаче, ещё 278 записей отмечают вход в обработчик попытки. Распределение попыток по типу - 100 краж, 88 удалений, 47 изменений записи, 30 расследований и 13 поисков сведений. Две категории, изменение записи и поиск сведений, вместе дают 60 из 278, около 21,6%. Для них в <code>Agent::AttemptMission</code> нет отдельной ветки. Задание удаляется из очереди. Нельзя писать, что агенты успешно выполнили 278 контрактов или что остальные 218 обязательно удались. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/missiongenerator.h#L22-L36">Типы</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/agent.cpp#L512-L541">разбор очереди</a>, <a href="events.html#L44">пример с заказом Introversion Software</a>.</p>
 <p>Журнал содержит 119 новых публикаций. Из них 53 с признаком кражи, 38 об удалении, 6 об аресте, одна с признаком уничтожения и 21 без специальной метки. Последняя категория включает сюжетные тексты. К концу прогона на экране осталось 23 записи с учётом старых. Начальный запас в 11 заметок, приток в 119 и конечный остаток в 23 дают 107 выбывших записей. Это расчёт по снимкам и вызовам публикации, а не запись 107 отдельных операций удаления.</p>
 <p>У 92 публикаций удалось определить компанию по адресу машины. Во всех 92 случаях цена акции непосредственно перед добавлением заметки и сразу после совпала. Пример Alpha Microsystems интереснее постоянной цены. <a href="events.html#L201">26 апреля это 21</a>, <a href="events.html#L273">7 мая уже 20</a>, а внутри каждого из двух вызовов цена неизменна. Этот замер проверяет только само помещение заметки в ленту. Он не исключает других последствий того же происшествия до или после вызова. См. <a href="04-economy.html">экономику</a>.</p>
-<p>Баланс игрока уменьшался на 300 первого числа каждого месяца. Это соответствует взносу Uplink. Столбец <code>credits</code> показывает <code>GetBalance()</code>, сумма долга в нём отдельно не указана. Вычитать 1 800 из 3 000 для оценки процентов по кредиту было бы ошибкой. <a href="days.html#L8">Первое списание</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/game/data/data.h#L430">размер</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/scheduler/notificationevent.cpp#L592-L650">повторное назначение</a>.</p>
-<h2 id="s2">Развязка без участия игрока</h2>
-<p><a href="events.html#L1">25 марта</a> среди сообщений о работе агентов появилась заметка о необычном найме. <a href="events.html#L80">9 апреля</a> сообщили о смерти лидера. <a href="events.html#L181">24 апреля</a> сработала вспышка в Arunmor. <a href="events.html#L413">3 июня</a> между предупреждением о близком запуске и сообщением о последствиях прошло десять игровых минут. <a href="events.html#L467">12 июня</a> появился приговор лидеру Andromeda, <a href="events.html#L492">16 июня</a> вышла ретроспектива. Партия продолжалась, последняя строка <a href="events.html#L675">24 июля</a> сообщает об аресте Christopher Page.</p>
-<p>Сценарист придумал судебный процесс заранее. Шесть арестов в счётчике журнала имеют тип 2, а статья о приговоре лидеру Andromeda идёт с типом 0. Прибавлять седьмого заключённого только по этому заголовку нельзя. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L2974-L2995">Сцена приговора</a>, <a href="06-news.html">устройство ленты</a>.</p>
-<h2 id="s3">Метод и границы опыта</h2>
-<p>Локальная сборка Linux Release, ревизия <code>0a2dca9</code>, копия уже зарегистрированного тестового профиля WideTest, созданного для проверки широкого экрана. В начале наблюдения 24 марта 2010 года, 06:05. Это не новый мир с фиксированным начальным числом. Генератор случайных чисел получил <code>srand(117)</code> только после загрузки копии. В отдельной компоновке наблюдатель отключал синхронизацию часов с реальным временем, 34 560 раз прибавлял пять минут и вызывал штатный <code>World::Update</code>. Обновления экранов, клики и автосохранения обычной игровой сессии между шагами не воспроизводились. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/world.cpp#L461-L502">Обновление мира</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/date.cpp#L347-L410">отличия игровых скоростей</a>.</p>
+<p>Баланс игрока уменьшался на 300 первого числа каждого месяца. Это соответствует взносу Uplink. Столбец <code>credits</code> показывает <code>GetBalance()</code>, сумма долга в нём отдельно не указана. Вычитать 1 800 из 3 000 для оценки процентов по кредиту было бы ошибкой. <a href="days.html#L8">Первое списание</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/game/data/data.h#L430">размер</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/scheduler/notificationevent.cpp#L592-L650">повторное назначение</a>.</p></div>
+</details>
+<h2 id="s2">Как закончилась история без агента WideTest</h2>
+<p>25 марта в газете мелькнула заметка о необычном найме. 9 апреля сообщили о смерти лучшего агента, а 24 апреля о вспышке в Arunmor. 3 июня предупреждение о скором запуске Revelation и первые сообщения о последствиях разделили всего десять игровых минут.</p>
+<p>12 июня газета опубликовала приговор лидеру Andromeda. Это часть сюжета. Прибавлять осуждённого к шести арестам, которые мы наблюдали в самом мире, оснований нет.</p>
+<p>16 июня журналисты подвели итоги кризиса. Работа на бирже продолжалась. Последнее событие в журнале, уже 24 июля, снова местного масштаба. Под арест попал Christopher Page.</p>
+<details class="evidence" id="code-2"><summary><span aria-hidden="true">&lt;/&gt;</span> Код и источники</summary>
+<div class="notes"><p><a href="events.html#L1">25 марта</a> среди сообщений о работе агентов появилась заметка о необычном найме. <a href="events.html#L80">9 апреля</a> сообщили о смерти лидера. <a href="events.html#L181">24 апреля</a> сработала вспышка в Arunmor. <a href="events.html#L413">3 июня</a> между предупреждением о близком запуске и сообщением о последствиях прошло десять игровых минут. <a href="events.html#L467">12 июня</a> появился приговор лидеру Andromeda, <a href="events.html#L492">16 июня</a> вышла ретроспектива. Партия продолжалась, последняя строка <a href="events.html#L675">24 июля</a> сообщает об аресте Christopher Page.</p>
+<p>Сценарист придумал судебный процесс заранее. Шесть арестов в счётчике журнала имеют тип 2, а статья о приговоре лидеру Andromeda идёт с типом 0. Прибавлять седьмого заключённого только по этому заголовку нельзя. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L2974-L2995">Сцена приговора</a>, <a href="06-news.html">устройство ленты</a>.</p></div>
+</details>
+<h2 id="s3">Что показывает эта партия</h2>
+<p>Наблюдение началось утром 24 марта 2010 года, сразу после регистрации WideTest. Мир двигался с шагом в пять игровых минут. Каждые сутки мы записывали состояние доски, ленты, счёта игрока и жителей мира.</p>
+<p>Трижды повторяли <strong>одну и ту же партию</strong> с одной исходной точки. Так удалось проверить последовательность событий и отдельно проследить за <a href="10-review.html">ценой акций</a>. В другой партии у заказа могут оказаться совсем другие участники.</p>
+<details class="evidence" id="code-3"><summary><span aria-hidden="true">&lt;/&gt;</span> Код и источники</summary>
+<div class="notes"><p>Локальная сборка Linux Release, ревизия <code>0a2dca9</code>, копия уже зарегистрированного тестового профиля WideTest, созданного для проверки широкого экрана. В начале наблюдения 24 марта 2010 года, 06:05. Это не новый мир с фиксированным начальным числом. Генератор случайных чисел получил <code>srand(117)</code> только после загрузки копии. В отдельной компоновке наблюдатель отключал синхронизацию часов с реальным временем, 34 560 раз прибавлял пять минут и вызывал штатный <code>World::Update</code>. Обновления экранов, клики и автосохранения обычной игровой сессии между шагами не воспроизводились. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/world.cpp#L461-L502">Обновление мира</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/date.cpp#L347-L410">отличия игровых скоростей</a>.</p>
 <p>Первый прогон фиксировал выдачу заданий, попытки и публикации. Во втором добавил адреса целей для типов 1 и 2, имя и адрес для типа 6. Все исходные поля 675 событий совпали, суточные таблицы совпали побайтово. Это проверка повторяемости одной траектории, а не выборка из двух разных миров. В архиве сохранены расширенные данные. Личные сохранения, двоичные файлы и рабочий профиль в отчёт не входят.</p>
 <p><a href="days.html#L1">days.tsv</a> содержит заголовок и 121 снимок, включая исходный. <code>board</code> и <code>news</code> обозначают длины списков, <code>agents</code> число объектов Agent без Player, <code>agent_jobs</code> суммарную длину их очередей, <code>jail_all</code> и <code>dead_all</code> число людей с соответствующим битом статуса. <code>mail</code> обозначает длину списка писем, <code>Uplink_price</code> цену самой Uplink.</p>
-<p><a href="events.html#L1">events.tsv</a> записан без шапки. Поля отделены табуляцией. Первое поле всегда содержит время, второе указывает вид события. Для <code>take</code> и <code>try</code> далее идут агент, номер типа миссии, наниматель, описание и дополнительные поля по типу задания. Для <code>news</code> далее следуют <code>data1</code>, номер типа заметки, <code>data2</code>, заголовок. Если известен владелец, добавлены компания и две цены. Одно и то же число в строках <code>news</code> и <code>try</code> обозначает разные вещи. В частности, тип 6 у задания означает расследование, у статьи - уничтожение машины.</p></main><footer><a href="index.html">Оглавление</a><a href="08-design.html">Назад</a><a href="10-review.html">Дальше</a><a href="09-observation.md">Markdown</a></footer></body></html>
+<p><a href="events.html#L1">events.tsv</a> записан без шапки. Поля отделены табуляцией. Первое поле всегда содержит время, второе указывает вид события. Для <code>take</code> и <code>try</code> далее идут агент, номер типа миссии, наниматель, описание и дополнительные поля по типу задания. Для <code>news</code> далее следуют <code>data1</code>, номер типа заметки, <code>data2</code>, заголовок. Если известен владелец, добавлены компания и две цены. Одно и то же число в строках <code>news</code> и <code>try</code> обозначает разные вещи. В частности, тип 6 у задания означает расследование, у статьи - уничтожение машины.</p></div>
+</details>
+</main><footer><a href="index.html">Все главы</a>
+<a href="08-design.html">← Глава 08</a>
+<a href="10-review.html">Глава 10 →</a>
+<a href="09-observation.md">Подробный разбор в Markdown</a></footer></body></html>

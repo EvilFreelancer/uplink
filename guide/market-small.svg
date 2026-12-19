@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 256" font-family="Ubuntu,Arial,sans-serif" font-size="13">
+<title>Котировки Arunmor и ARC в кредитах</title>
+<rect width="345" height="256" fill="#061235"/>
+<text x="10" y="222.0" fill="#cbddff" text-anchor="start">40</text>
+<path stroke="#243e79" d="M35 218.0H327"/>
+<text x="10" y="188.3" fill="#cbddff" text-anchor="start">45</text>
+<path stroke="#243e79" d="M35 184.3H327"/>
+<text x="10" y="154.61" fill="#cbddff" text-anchor="start">50</text>
+<path stroke="#243e79" d="M35 150.61H327"/>
+<text x="10" y="120.91" fill="#cbddff" text-anchor="start">55</text>
+<path stroke="#243e79" d="M35 116.91H327"/>
+<text x="10" y="87.22" fill="#cbddff" text-anchor="start">60</text>
+<path stroke="#243e79" d="M35 83.22H327"/>
+<text x="35.0" y="243" fill="#cbddff" text-anchor="middle">24.03</text>
+<text x="106.75" y="243" fill="#cbddff" text-anchor="middle">24.04</text>
+<text x="178.5" y="243" fill="#cbddff" text-anchor="middle">24.05</text>
+<text x="250.25" y="243" fill="#cbddff" text-anchor="middle">24.06</text>
+<text x="322.0" y="243" fill="#cbddff" text-anchor="middle">24.07</text>
+<path d="M16 23h21" stroke="#86dfe4" stroke-width="3"/><text x="46" y="28" fill="#86dfe4" text-anchor="start">Arunmor</text>
+<path d="M35 123.65H51.14V170.83H122.89V76.48H194.64V191.04H322.0" stroke="#86dfe4" stroke-width="2.5" fill="none"/>
+<path d="M163 23h21" stroke="#ffa599" stroke-width="3"/><text x="193" y="28" fill="#ffa599" text-anchor="start">ARC</text>
+<path d="M35 177.57H51.14V157.35H122.89V137.13H194.64V110.17H266.39V103.43H322.0" stroke="#ffa599" stroke-width="2.5" fill="none"/>
+<path stroke="#b6c8ff" stroke-dasharray="4 5" d="M232.69 58V218"/>
+<circle cx="232.69" cy="191.04" r="4" fill="#86dfe4"/>
+<text x="238.69" y="179.04" fill="#cbddff" text-anchor="start">16.06 · 44</text>
+<text x="132.58" y="68.48" fill="#86dfe4" text-anchor="start">61</text>
+</svg>

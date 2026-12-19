@@ -120,3 +120,12 @@ footer a{color:#d7e3ff}
 }
 @media (max-width:370px){.actions .btn{font-size:12px}.actions svg,.source .icon{display:none}.brand{gap:5px}.path strong{font-size:22px}.bar{gap:3px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.repos summary{display:flex;align-items:center;gap:14px;cursor:pointer;padding:15px 20px;list-style:none;background:linear-gradient(100deg,#0c2060,#060d25);border:1px solid #304f9d;font-weight:500}
+.repos summary:hover{border-color:var(--rim)}
+.repos summary span{color:var(--accent);font-family:monospace}
+.repos summary small{color:var(--muted);letter-spacing:0;font-size:15px;font-weight:400}
+.repos summary::after{content:'+';margin-left:auto;font-size:21px;color:var(--accent)}
+.repos[open] summary::after{content:'−'}
+.repos[open] .sources{margin-top:12px}
+@media(max-width:930px){nav{gap:15px}}
+@media(max-width:570px){.repos summary{gap:10px;padding:12px}.repos summary small{font-size:13px}.repos summary span{display:none}nav{grid-template-columns:repeat(2,1fr)}.bar:has(.mobile[hidden]){margin-bottom:158px}}

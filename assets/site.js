@@ -28,3 +28,14 @@ filters.addEventListener('click', event => {
     card.hidden = topic !== 'all' && card.dataset.topic !== topic;
   }
 });
+
+const sourcePanel = document.querySelector('#code');
+function showCode() {
+  sourcePanel.open = true;
+}
+function followFragment() {
+  if (['#code', '#code-title'].includes(location.hash)) showCode();
+}
+menu.querySelector('[href="#code"]').addEventListener('click', showCode);
+window.addEventListener('hashchange', followFragment);
+followFragment();
