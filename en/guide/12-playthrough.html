@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The WideTest diary · Uplink</title>
+<meta name="description" content="I sent the client an email saying the job was done without even opening the training server. The game let me press Send and sent a rejection a second later."><meta property="og:description" content="I sent the client an email saying the job was done without even opening the training server. The game let me press Send and sent a rejection a second later.">
+<meta property="og:title" content="The WideTest diary"><meta property="og:type" content="article">
+<meta property="og:image" content="https://evilfreelancer.github.io/uplink/assets/cover-en.jpg">
+<meta property="og:url" content="https://evilfreelancer.github.io/uplink/en/guide/12-playthrough.html">
+<link rel="canonical" href="https://evilfreelancer.github.io/uplink/en/guide/12-playthrough.html">
+<link rel="alternate" hreflang="ru" href="https://evilfreelancer.github.io/uplink/guide/12-playthrough.html"><link rel="alternate" hreflang="en" href="https://evilfreelancer.github.io/uplink/en/guide/12-playthrough.html">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../../assets/mark.svg">
+<link rel="stylesheet" href="../../guide/style.css"><link rel="stylesheet" href="../../guide/screens.css">
+<link rel="stylesheet" href="../../assets/language.css"><script defer src="../../assets/language.js"></script>
+<script defer src="../../guide/reader.js"></script><script defer src="../../guide/screens.js"></script>
+</head><body><header class="reader-bar"><div class="reader-wrap">
+<a class="logo" href="../index.html"><img src="../../assets/mark.svg" alt="" width="37" height="36"><img src="../../assets/title.svg" width="107" height="20" alt="Uplink"></a>
+<nav aria-label="Site navigation"><a href="index.html">Encyclopedia</a><a href="02-story.html">Story</a><a href="09-observation.html">120 days</a><a href="12-playthrough.html">Diary</a><a href="screenshots.html">Screenshots</a></nav>
+<a class="source-link" href="../index.html#code">&lt;/&gt; Code</a>
+<div class="languages" role="group" aria-label="Language"><a lang="ru" aria-label="Русский" hreflang="ru" href="../../guide/12-playthrough.html">RU</a><span lang="en" aria-label="English" aria-current="true">EN</span></div>
+<button type="button" class="menu-button" aria-expanded="false" aria-label="Menu" hidden>☰</button>
+</div></header>
+<main><div class="chapter"><a href="index.html">Encyclopedia</a> / Chapter 12 of 12 · Spoilers</div>
+<h1>The WideTest diary</h1>
+<p>I sent the client an email saying the job was done without even opening the training server. The game let me press Send and sent a rejection a second later.</p>
+<blockquote>
+<p>You don't appear to have attached the file.</p>
+</blockquote>
+<p>That time I made the mistake on purpose. The second time, I genuinely thought I already had the file.</p>
+<details class="toc"><summary>On this page</summary><a href="#s0">24 March. Where’s my file?</a><a href="#s1">15 April. An invitation after a failed connection</a><a href="#s2">18 April. Two employers, one file</a><a href="#s3">May. Where did the three missions go?</a><a href="#s4">Four outcomes from the same save</a><a href="#s5">What to remember before the finale</a><a href="#s6">What I could verify</a></details>
+<details class="evidence" id="code-intro"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p><strong>How to read this.</strong> I first played through the interface in a normal Linux build. From the 18 April checkpoint, I separately tested the branches in the engine. The endings section distinguishes between the two methods. <a href="index.html">Back to contents</a>.</p>
+<p>I sent the client an email that already said the job was done. At that point I hadn't even opened the training server. The game let me press Send and sent a rejection a second later.</p>
+<blockquote>
+<p>You don't appear to have attached the file.</p>
+</blockquote>
+<p>That was a deliberate test. My second mistake was accidental. I mistook the end of the transfer for the end of the copy operation. In Uplink, those are two different events.</p></div>
+</details>
+<h2 id="s0">24 March. Where’s my file?</h2>
+<p>Immediately after registering, I had 3,000 credits in my account. I spent half of that on a program for the first mission. The job itself paid exactly zero.</p>
+<figure><a href="../../guide/journey/order.png"><img alt="The Uplink store on the left, the reply to an empty email on the right" loading="lazy" src="../../guide/journey/order.png"/></a><figcaption><em>The Uplink store on the left, the reply to an empty email on the right. The client wrote "Mission NOT completed", but the mission icon remained at the right edge of the screen.</em></figcaption></figure>
+<p>The training machine terminated my first connection. I returned to the gateway and tried again.</p>
+<figure><a href="../../guide/journey/access.png"><img alt='The first attempt ended with "Connection terminated by remote host"' loading="lazy" src="../../guide/journey/access.png"/></a><figcaption><em>The first attempt ended with "Connection terminated by remote host". In this exercise, returning to the gateway is enough.</em></figcaption></figure>
+<p>This time I pressed Proceed too early. While the program was still filling in the field, "Invalid Name or Code" remained on the screen. I was about to start over, but another click on the same button opened the menu.</p>
+<figure><a href="../../guide/journey/target.png"><img alt="Uplink test data is being transferred on the left" loading="lazy" src="../../guide/journey/target.png"/></a><figcaption><em>Uplink test data is being transferred on the left. On the right, the file is not yet in Memory Banks.</em></figcaption></figure>
+<p>I clicked an empty space in memory while the transfer was still underway. The bar reached the end, but the file wasn't on my gateway. It turned out that the copier was waiting for me to specify <strong>where to put the data</strong>. After a second click, six blocks turned green.</p>
+<figure><a href="../../guide/journey/file.png"><img alt="The same data is now visible on both the training machine and my gateway" loading="lazy" src="../../guide/journey/file.png"/></a><figcaption><em>The same data is now visible on both the training machine and my gateway. The green bar on the right starts at address 002.</em></figcaption></figure>
+<figure><a href="../../guide/journey/filled.png"><img alt="In the second reply, the file name replaces None attached at the bottom of the email" loading="lazy" src="../../guide/journey/filled.png"/></a><figcaption><em>In the second reply, the file name replaces None attached at the bottom of the email. That line matters, not the prewritten text above it.</em></figcaption></figure>
+<p>I attached the file to the email, but skipped the instruction to remove my traces. The client accepted the job. That doesn't mean traces left on another machine won't lead to an investigation.</p>
+<figure><a href="../../guide/journey/bbs.png"><img alt="After loading the 24 March save, a readable entry appeared among the locked ones on the mission list" loading="lazy" src="../../guide/journey/bbs.png"/></a><figcaption><em>After loading the 24 March save, a readable entry appeared among the locked ones on the mission list. Beginner and Neutral are visible on the right. I selected a locked entry, so the bottom still says my rank is insufficient.</em></figcaption></figure>
+<details class="evidence" id="code-0"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p><strong>Ordinary play.</strong> I loaded a copy of the WideTest profile immediately after registration, before completing the first mission. I had 3,000 credits, an ALPHA gateway and an email recommending that I take the test. This starting point can be reproduced without following my later decisions. The first save copy was made before any purchases.</p>
+<p>My second attempt to submit the job required spending half my money on an in-game program costing 1,500. The job itself paid exactly zero. The training machine terminated the first direct connection, but let me return. There was no penalty or loss screen.</p>
+<p>On the second attempt I rushed to press Proceed. First I saw "Invalid Name or Code", then the in-game program finished filling in the field. The old error remained on the screen. Clicking the same button again opened the menu. If you look only at the conspicuous message, it's easy to start over unnecessarily.</p>
+<p>My first click on an empty space came while the transfer was still underway. After it finished, I clicked the memory again. A green bar appeared across six blocks. Only then did the name become available in the attachment list. Leaving the server before that point is risky. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/interface/taskmanager/filecopier.cpp#L354-L366">The copier changes state rather than writing a file</a>.</p>
+<p>I sent the file without carrying out the instruction to remove my traces. The mission disappeared, and after restarting I still had the Beginner rank. This check has a clear limit. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/missiongenerator.cpp#L2853-L2875">Acceptance of a single file</a> checks the attachment name and whether it is unencrypted. It does not read logs. That says nothing about the consequences of a separate investigation on another machine.</p></div>
+</details>
+<h2 id="s1">15 April. An invitation after a failed connection</h2>
+<p>Instead of taking the first paid job, I chose to speed up time. In my inbox I found a posthumous email from Moondawgy, sent at seven in the evening on 13 April. The address of the ARC Central Mainframe appeared on my gateway.</p>
+<p>I saved a copy of the profile. In the first run, I clicked the address and didn't even reach the login screen.</p>
+<figure><a href="../../guide/journey/visit.png"><img alt="15 April" loading="lazy" src="../../guide/journey/visit.png"/></a><figcaption><em>15 April. "Failed to establish connection" looks like a dead end. I hadn't received a mission from ARC yet.</em></figcaption></figure>
+<figure><a href="../../guide/journey/offer.png"><img alt="The invitation &quot;An offer you can't refuse&quot; arrived at 00:00 on 17 April" loading="lazy" src="../../guide/journey/offer.png"/></a><figcaption><em>The invitation "An offer you can't refuse" arrived at 00:00 on 17 April. I opened it the next day. ARC was already talking about my interest in its system.</em></figcaption></figure>
+<p>In the second copy, I simply waited. By the evening of 19 April, there was still no invitation.</p>
+<figure><a href="../../guide/journey/ctrl2.png"><img alt="Control from the same save" loading="lazy" src="../../guide/journey/ctrl2.png"/></a><figcaption><em>Control from the same save. I did not click the ARC address. At 23:15 on 19 April, the most recent email was still Moondawgy's warning from the 13th.</em></figcaption></figure>
+<p>For ARC, the attempt alone was enough. I suppose the company could well have noticed it. But from the refusal message, I would never have guessed I'd advanced the story.</p>
+<details class="evidence" id="code-1"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p><strong>Ordinary play, a check from one save.</strong> After the tutorial, the mission list let me inspect the terms of the first paid job and talk to the client. I decided not to take it and sped up time. The story continued without my having to work up to a high rank. A posthumous email from Moondawgy, dated 13 April, 19:00, appeared in my inbox. I read it on the 15th. The address of the ARC Central Mainframe appeared on the gateway.</p>
+<p>At point <code>03</code> I split the game in two. In the first copy I clicked the new address once. I didn't even reach the login screen.</p>
+<p>The <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/interface/remoteinterface/linksscreen_interface.cpp#L134-L141">address selection handler</a> first calls Connect and only then opens the destination screen. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/connection.cpp#L209-L219">At connection time</a>, the game already records interest in ARC. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/interface/remoteinterface/remoteinterface.cpp#L168-L185">Refusal of the external connection</a> follows later. It resets the route, but not the flag. In the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L1724-L1758">recruitment scene</a>, the flag is enough to trigger the invitation. This is a mismatch between feedback and story. I wouldn't call it a writing error. The company could well have noticed even a failed attempt. But after such a refusal, the player has no reason to think they've already made progress.</p></div>
+</details>
+<h2 id="s2">18 April. Two employers, one file</h2>
+<p>I replied to ARC. Revelation 1.0 appeared on my gateway, and the MaidenFlight mission came with a 10,000-credit advance. After accounting for my purchase and the April charge, I had 11,200 credits. A few minutes later, a second offer arrived.</p>
+<figure><a href="../../guide/journey/counter.png"><img alt="A counteroffer" loading="lazy" src="../../guide/journey/counter.png"/></a><figcaption><em>A counteroffer. It arrives only after ARC has issued the mission and transferred the money. The next scene is scheduled for two in-game minutes after the reply to ARC.</em></figcaption></figure>
+<p><strong>08:54. The common fork.</strong> Both emails were still in my inbox, the program was in memory, and I could still complete the first job. I exited the game and made a copy of the profile. This is the point I later returned to in order to compare endings.</p>
+<figure><a href="../../guide/journey/sendfile.png"><img alt="After reloading, I opened my reply to Arunmor" loading="lazy" src="../../guide/journey/sendfile.png"/></a><figcaption><em>After reloading, I opened my reply to Arunmor. The list above the attachment button contains both Revelation and the training data. An extra mission can be completed, while a forgotten file can occupy memory for a long time.</em></figcaption></figure>
+<figure><a href="../../guide/journey/submitted.png"><img alt="Backfire" loading="lazy" src="../../guide/journey/submitted.png"/></a><figcaption><em>Backfire. I selected Revelation and checked the recipient. I did not run the program on my own gateway.</em></figcaption></figure>
+<p>Arunmor paid another 15,000 for a copy of Revelation. ARC's mission remained on the screen. Judging by the icons, it looked as though I could still complete both jobs, even though I'd already chosen a side.</p>
+<figure><a href="../../guide/journey/answerfaith.png"><img alt="18 April, 08:54" loading="lazy" src="../../guide/journey/answerfaith.png"/></a><figcaption><em>18 April, 08:54. Arunmor confirms receipt. The account already holds 26,200, the new Uplink rank is Novice, and the unofficial rating is Neutral.</em></figcaption></figure>
+<figure><a href="../../guide/journey/chapter4.png"><img alt="ARC sent Warning at 13:54 the same day" loading="lazy" src="../../guide/journey/chapter4.png"/></a><figcaption><em>ARC sent Warning at 13:54 the same day. Exactly five in-game hours passed between the emails. By 25 April the MaidenFlight icon was gone. The date at the top of the screenshot shows when it was read.</em></figcaption></figure>
+<details class="evidence" id="code-2"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p><strong>Ordinary play.</strong> I replied to ARC's offer, leaving the prewritten email text unchanged. Revelation 1.0, a mission to test it and a 10,000 advance appeared on my gateway. My balance rose to 11,200. The arithmetic worked out to the credit. Of the original 3,000, I spent 1,500 on the purchase and another 300 went on charges during April. Only a few in-game minutes passed before Arunmor wrote to me.</p>
+<p><strong>Common fork <code>05-fork</code>.</strong> I exited the game normally, saved a copy of the profile and loaded it again. The clock read 08:54:19 on 18 April. Both emails were present, Revelation was in memory, and the MaidenFlight mission could still be completed. This is the last common point for the four test runs below. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L623-L646">How the game schedules the next scene</a>.</p>
+<p>The most unsettling thing here is the lack of immediate confirmation that I'd broken with the first client. I received 15,000 credits from the second employer, but the first employer's mission remained in the interface. Judging by the icons, you might try to complete both. In fact, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L728-L747">loyalty has already changed</a>. The old mission is <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L1844-L1865">removed by the next scene</a>, whose delay is chosen from 0 to 11 in-game hours.</p></div>
+</details>
+<h2 id="s3">May. Where did the three missions go?</h2>
+<p>By May, three Arunmor missions had accumulated on the panel. I completed none of them. I wanted to find out whether the story would wait for me.</p>
+<figure><a href="../../guide/journey/orders.png"><img alt="19 May" loading="lazy" src="../../guide/journey/orders.png"/></a><figcaption><em>19 May. Three cards from one game, left to right: Tracer, TakeMeToYourLeader and ARCInfiltration. I placed the excerpts side by side for comparison. Each full screenshot is available below.</em></figcaption></figure>
+<p>On 25 May I opened the last mission and sped up time. On 27 May the window disappeared and the clock returned to normal speed. Only one icon remained in place of the previous three. I had missed the chance to earn 70,000 credits, but that money wasn't deducted from my account.</p>
+<figure><a href="../../guide/journey/alert.png"><img alt="CounterAttack, 50,000 credits" loading="lazy" src="../../guide/journey/alert.png"/></a><figcaption><em>CounterAttack, 50,000 credits. The beginning of the outbreak is more noticeable in the new red dots on the map than in the changed icons. The clock at the top shows 27 May.</em></figcaption></figure>
+<h3>What speeding up cost me</h3>
+<p>I saved another copy and let the clock run on. An open mission card doesn't pause the world.</p>
+<figure><a href="../../guide/journey/redmap.png"><img alt="27 May" loading="lazy" src="../../guide/journey/redmap.png"/></a><figcaption><em>27 May. The same continents and the same addresses. Now some nodes have turned red, others black. The connection buttons and local tools are still available.</em></figcaption></figure>
+<figure><a href="../../guide/journey/aftermath.png"><img alt="The interface disappeared" loading="lazy" src="../../guide/journey/aftermath.png"/></a><figcaption><em>The interface disappeared. The message about problems at network providers starts breaking apart as it is being typed. This is an in-game scene, not a Linux freeze.</em></figcaption></figure>
+<figure><a href="../../guide/journey/reobit.png"><img alt="Logging in again as WideTest" loading="lazy" src="../../guide/journey/reobit.png"/></a><figcaption><em>Logging in again as WideTest. I had one special award, 25,900 credits in the final statistics and 48,600 points. There is no way back to the map from this profile.</em></figcaption></figure>
+<p><strong>That was the end of my game played through the interface.</strong> Instead of the world, Uplink wrote an obituary to the profile. After logging in again, I could see my score, but I could no longer open the map. I could restore the active mission only from a backup.</p>
+<details class="evidence" id="code-3"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p><strong>Ordinary play, the same Arunmor game.</strong> I left three contracts outstanding to find out whether the story would reach its conclusion without them. The first paid 10,000, the second and third 30,000 each. That's 70,000 in potential earnings, not a penalty. By the second half of May I was used to the missions waiting in the bottom-right corner. I submitted none of them.</p>
+<p>Open separately: <a href="../../guide/journey/firstact.png">first mission</a>, <a href="../../guide/journey/secondact.png">second</a>, <a href="../../guide/journey/thirdact.png">third</a>.</p>
+<p>After loading <code>10-may</code> from 25 May, I opened the last of the three missions and sped up time again. On 27 May the old window disappeared and the clock returned to normal speed. Only one of the three icons remained on the panel. Inside was an entirely different job.</p>
+<p>This is not a loading error. The <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L2580-L2593">scenario first removes the previous contracts</a>, then <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L2675-L2700">issues the final one and restores normal speed</a>. The <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L542-L564">removal itself</a> does not impose a 70,000 penalty. An open card grants no reprieve.</p>
+<h3>What speeding up cost me</h3>
+<p>I exited with F12, copied <code>11-crisis</code> and continued from the copy. The mission briefing says the disease is spreading. An open card does not pause the world. I skipped the defence, let the clock run on and watched the world map change.</p>
+<p><strong>The costliest mistake is leaving the only copy of the profile in the working folder.</strong> Before the ending, the file was 1,310,809 bytes. After the loss, the same WideTest.usr was 239 bytes. Two repeated exits produced the same SHA-256. After restoring a separate copy of <code>11-crisis</code>, I saw the map again with CounterAttack active. When <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/game/game.cpp#L389-L409">writing Game Over</a>, the game saves an obituary instead of the world. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/game/game.cpp#L336-L354">Loading reads it back</a>. These sizes apply to this particular game. A different cause of termination produced a different size.</p></div>
+</details>
+<h2 id="s4">Four outcomes from the same save</h2>
+<p>To compare the endings, I returned to the morning of 18 April. In four copies of the profile, a test program performed some of the actions. The game itself determined the side, issued missions and credited the results. Both victories came from this experiment, not from two manual playthroughs.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Side and log</th>
+<th>Credited</th>
+<th>What happened on 27 May</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Side and log">Arunmor, active</td>
+<td data-label="Credited">Backfire, Tracer, CounterAttack</td>
+<td data-label="What happened on 27 May">12:59. The list of infection sites is empty; a victory email arrived. The career can continue.</td>
+</tr>
+<tr>
+<td data-label="Side and log">Arunmor, without defence</td>
+<td data-label="Credited">Backfire only</td>
+<td data-label="What happened on 27 May">23:05. There are 20 infection sites on the list. Uplink closed; CounterAttack was not credited.</td>
+</tr>
+<tr>
+<td data-label="Side and log">ARC, active</td>
+<td data-label="Credited">MaidenFlight, Darwin, GrandTour</td>
+<td data-label="What happened on 27 May">14:56. The last measurement recorded 23 infection sites. Uplink closed; the contract was paid.</td>
+</tr>
+<tr>
+<td data-label="Side and log">ARC, no action in the finale</td>
+<td data-label="Credited">MaidenFlight only</td>
+<td data-label="What happened on 27 May">15:07. A raid; the contract was not credited, and the agent lost the job for collaborating with ARC.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A fifth run started from an earlier point. In it, I didn't visit the ARC server and didn't receive an invitation. By 5 June the story had reached the epilogue without WideTest completing a single special mission.</p>
+<h3>Arunmor. Who was actually arrested?</h3>
+<p>In the winning game, I opened my mail and thought for a moment that it was all over. Judging by the subject line, my employers had been arrested.</p>
+<figure><a href="../../guide/journey/a4.png"><img alt="I opened the victorious Arunmor save" loading="lazy" src="../../guide/journey/a4.png"/></a><figcaption><em>I opened the victorious Arunmor save. The email subject says "Arunmor has been busted". Inside, the author writes about a raid on ARC headquarters.</em></figcaption></figure>
+<p>Inside, I found that federal agents had raided ARC headquarters. The author had mixed up the companies in the subject line. The raid prevented new outbreaks, but the existing infection sites still had to be dealt with.</p>
+<figure><a href="../../guide/journey/a3.png"><img alt="The next email, sent in the same minute" loading="lazy" src="../../guide/journey/a3.png"/></a><figcaption><em>The next email, sent in the same minute. "Revelation has been destroyed" confirms victory, and the interface remains available.</em></figcaption></figure>
+<h3>ARC. A reward in the obituary</h3>
+<p>ARC promised 50,000 for the final job. There was barely enough space for it on the starting gateway.</p>
+<figure><a href="../../guide/journey/gta.png"><img alt="GrandTour" loading="lazy" src="../../guide/journey/gta.png"/></a><figcaption><em>GrandTour. From a copy prepared by the engine, I opened the ARC mission card. The final job promises 50,000 credits.</em></figcaption></figure>
+<figure><a href="../../guide/journey/memory24.png"><img alt="The starting ALPHA still held the training data and two versions of Revelation" loading="lazy" src="../../guide/journey/memory24.png"/></a><figcaption><em>The starting ALPHA still held the training data and two versions of Revelation. In total, 23 of 24 Gq are occupied. This game did not require a memory upgrade.</em></figcaption></figure>
+<p>To compare the payments, I took two copies from <strong>after Darwin</strong>. In the no-action experiment in the table above, that mission had not yet been completed. In the first copy, I simply let the deadline pass. In the second, I opened the game after the experiment had already taken the outbreak to an irreversible stage.</p>
+<figure><a href="../../guide/journey/timeoutobit.png"><img alt="The deadline passed" loading="lazy" src="../../guide/journey/timeoutobit.png"/></a><figcaption><em>The deadline passed. The stated reason is working for Andromeda during the crisis. Two awards, 35,900 credits, 79,200 points.</em></figcaption></figure>
+<figure><a href="../../guide/journey/victoryobit.png"><img alt="ARC victory" loading="lazy" src="../../guide/journey/victoryobit.png"/></a><figcaption><em>ARC victory. Three awards, 85,900 credits, 151,200 points. The notification of the network collapse matches the one from my defeat on Arunmor's side.</em></figcaption></figure>
+<p>The difference was 72,000 points. That included the payment, a third special award and points for difficulty. It's just a pity there's nothing left to buy with the money.</p>
+<details class="evidence" id="code-4"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p><strong>Engine experiment.</strong> In ordinary play I reached defeat on Arunmor's side. To compare endings, I returned to <code>05-fork</code>. In four independent copies, a temporary program called game handlers in place of some mouse actions. The engine determined the side, new missions and their completion. I do not present either victory as an uninterrupted manual playthrough. The final screenshots below show the normal build running these loaded copies.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Side and log</th>
+<th>Credited</th>
+<th>What happened on 27 May</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Side and log"><a href="../../guide/journey/arunmor.txt">Arunmor, active</a></td>
+<td data-label="Credited">Backfire, Tracer, CounterAttack</td>
+<td data-label="What happened on 27 May">12:59. The list of infection sites is empty; a victory email arrived. The career can continue.</td>
+</tr>
+<tr>
+<td data-label="Side and log"><a href="../../guide/journey/arunmor-idle.txt">Arunmor, without defence</a></td>
+<td data-label="Credited">Backfire only</td>
+<td data-label="What happened on 27 May">23:05. There are 20 infection sites on the list. Uplink closed; CounterAttack was not credited.</td>
+</tr>
+<tr>
+<td data-label="Side and log"><a href="../../guide/journey/arc.txt">ARC, active</a></td>
+<td data-label="Credited">MaidenFlight, Darwin, GrandTour</td>
+<td data-label="What happened on 27 May">14:56. The last measurement recorded 23 infection sites. Uplink closed; the contract was paid.</td>
+</tr>
+<tr>
+<td data-label="Side and log"><a href="../../guide/journey/arc-idle.txt">ARC, no action in the finale</a></td>
+<td data-label="Credited">MaidenFlight only</td>
+<td data-label="What happened on 27 May">15:07. A raid; the contract was not credited, and the agent lost the job for collaborating with ARC.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The neutral control</strong> began earlier, from my <code>08-without-visit</code> save. In it the agent had not received an invitation. I let the <a href="../../guide/journey/neutral.txt">engine continue this game</a> without player action. On 5 June it reached act 6, scene 1; loyalty remained zero and no special missions had been credited. This checks that the epilogue is reached. It does not prove that a second player acted independently in the world and completed the entire campaign in my place.</p>
+<p>The active act-four runs checked completion of Darwin and Tracer. SaveItForTheJury, ShinyHammer, TakeMeToYourLeader and ARCInfiltration were checked only for issuance. Each has a separate save. In the passive runs, after choosing a side I skipped all three jobs and still received the final mission. The comparison does not measure the effect of skipping one mission. By the finale, program versions and event timing also differed.</p>
+<h3>Arunmor. Who was actually arrested?</h3>
+<p>This is a confirmed text error. The <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L2902-L2919">subject and body are created in the same place</a>. The player has little time, and the subject of an unread email reverses the meaning of the news. To fix it, I would change it to "ARC has been busted". The real danger is in the next sentence of the email. There will be no new launches after the raid, but the remaining infection sites can still destroy the network.</p>
+<p>The harness invoked the in-game Faith from the first minute. It left the last infection site until the raid, then removed it. This allowed the completion check itself to be tested. There is a potential trap. The <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L4605-L4638">victory check</a> runs when the game removes an address from the list. It requires the raid to have already happened. If the list is empty by the time of the raid and no such call occurs again, changing the flag in the arrest scene alone will not award victory. This is a conclusion from the code. I did not reproduce a stall caused by clearing the list too early in ordinary play.</p>
+<h3>ARC. A successful job sends the player to the obituary too</h3>
+<p>Two emails with attachments accompany <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L2600-L2640">issuance of the mission</a>. Don't rely on the mere presence of an email. The <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/player.cpp#L57-L68">player attempts to write the data to memory</a>, but does not check the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/computer/databank.cpp#L62-L73">storage response</a> here. This is a risk if there is not enough contiguous space. In the first version of the harness, I mistakenly copied attachments that had already been delivered a second time. I removed the duplication and repeated the experiment with the original 24 Gq. That repeat is the one included in the table and save set.</p>
+<p><strong>Two outcomes after Darwin.</strong> For the first screenshot, I opened <code>engine/arc/06-grand-tour</code> and let the deadline pass in ordinary play. For the second, the harness continued this variant until the outbreak became irreversible. I opened <code>08-threshold</code> in the normal client and waited for the ending. The first of these two attempts differs from the passive run in the table. Here Darwin had already been completed. The second screenshot shows the outcome after the specified threshold, not my ability to reach it in 15 minutes.</p>
+<p><strong>The 72,000-point difference can be accounted for exactly.</strong> GrandTour pays the agent 50,000 credits, the third special award gives another 20,000 points, and 20 difficulty points add 2,000. This is visible in the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L3792-L3800">mission card</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L505-L538">payment handler</a> and <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/game/gameobituary.cpp#L92-L111">obituary formula</a>. It's just a pity there's nothing left to buy with the money.</p>
+<p><strong>What I initially mistook for an error.</strong> The <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L2925-L2937">shared outbreak scene</a> contains a call to credit GrandTour even when Arunmor loses. However, the mission must be on the player's list, or the handler awards neither payment nor the award. The victory message via WinCode in <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/mainmenu/obituary_interface.cpp#L118-L140">this version of the obituary</a> is hidden by conditional compilation. On the losing side's screen I saw only one award, for Backfire. I found no false credit for GrandTour.</p></div>
+</details>
+<h2 id="s5">What to remember before the finale</h2>
+<p>After exiting the game, make separate copies of your profile before replying to Arunmor and before the end of May. At the end of a game, the same slot can hold either an entire world or only your career summary.</p>
+<p>Check the File line in your email. During the crisis, keep an eye on the map even when a mission card is open. And in the obituary, compare the reason Uplink closed, the awards and the balance. I saw the same message about the network's collapse both when I lost on Arunmor's side and when ARC won.</p>
+<details class="evidence" id="code-5"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><ol>
+<li>Make a separate copy of the profile before replying to Arunmor. In my experiment this is point <code>05-fork</code>. The profiles themselves are not published;</li>
+<li>after receiving an email with an attachment, check memory. Before sending, look at the File line. A filled-in email body proves nothing;</li>
+<li>don't take a refusal to connect to ARC as a reason to start over. For me, the visit itself was enough;</li>
+<li>save a separate checkpoint before the end of May. During the crisis, don't speed up the clock while reading mail. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/game/data/data.h#L383-L384">Fifteen and ten in-game minutes</a> refer to the raid, not a guaranteed time before the network is lost;</li>
+<li>after Game Over, compare the cause, payment and awards. The same outbreak message does not answer whether the job was completed.</li>
+</ol></div>
+</details>
+<h2 id="s6">What I could verify</h2>
+<p>In ordinary play I completed the tutorial, received ARC's offer, chose Arunmor and skipped the network defence. In separate checks I completed Darwin and Tracer. For four other intermediate missions, I checked only that they were issued.</p>
+<p>The missions chosen, program versions and timing of events all differed. These games let us compare the consequences of decisions, but not determine how long a human would need to win.</p>
+<details class="evidence" id="code-6"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p>Linux x86-64, full Developer CD 10.0 build, revision <code>0a2dca9</code>, interface at 200% at 1920 × 1080. The ordinary game ran through SDL in a separate Xvfb. I controlled the mouse and keyboard with xdotool, with artificial waits between actions. My delays are therefore unsuitable for estimating human reaction time. Sound was not tested in this run. All game dates refer to the WideTest world. Names, exact times and the order of some events change in another world.</p>
+<p>For the test, a <a href="../../guide/journey/engine/story.cpp">temporary wrapper</a> loaded a copy of the profile and updated the world with a fixed initial seed of 117. The step size before the finale was five in-game minutes, and one minute when checking reports and during the finale. The harness called methods of in-game programs, sent messages and simulated delivery of nine Darwin files with the in-game encryption flag already cleared. In GrandTour it processed up to two in-game machines per step; for Faith it allowed up to three attempts per infection site. This is not a measure of manual difficulty. It did not set act numbers, the side or the victory flag. The logs retain experiment events without operational startup output. The outbreak threshold is <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/game/data/data.h#L568">20 entries</a>, but the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L4558-L4576">ending is scheduled after a delay</a>. Thus, 23 in the last measurement does not mean the threshold is 23.</p>
+<p><a href="journey/README.md">Conditions for reproducing the experiment</a> · <a href="../../guide/journey/engine/gui/reproduce.sh">Run script</a> · <a href="../../guide/journey/engine/build.py">Building the harness</a> · <a href="../../guide/journey/engine/run.sh">Gameplay isolation</a>.</p></div>
+</details>
+</main><footer><a href="index.html">All chapters</a>
+<a href="11-archive.html">← Chapter 11</a>
+<a href="12-playthrough.md">Detailed notes in Markdown</a></footer></body></html>

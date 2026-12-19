@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the newspaper gets it wrong · Uplink</title>
+<meta name="description" content="In Uplink, you can learn about a theft in the morning news, find a mission to track down the culprit, and later read about their arrest. So how does the same newspaper end up reporting things that never happened?"><meta property="og:description" content="In Uplink, you can learn about a theft in the morning news, find a mission to track down the culprit, and later read about their arrest. So how does the same newspaper end up reporting things that never happened?">
+<meta property="og:title" content="When the newspaper gets it wrong"><meta property="og:type" content="article">
+<meta property="og:image" content="https://evilfreelancer.github.io/uplink/assets/cover-en.jpg">
+<meta property="og:url" content="https://evilfreelancer.github.io/uplink/en/guide/10-review.html">
+<link rel="canonical" href="https://evilfreelancer.github.io/uplink/en/guide/10-review.html">
+<link rel="alternate" hreflang="ru" href="https://evilfreelancer.github.io/uplink/guide/10-review.html"><link rel="alternate" hreflang="en" href="https://evilfreelancer.github.io/uplink/en/guide/10-review.html">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../../assets/mark.svg">
+<link rel="stylesheet" href="../../guide/style.css"><link rel="stylesheet" href="../../guide/screens.css">
+<link rel="stylesheet" href="../../assets/language.css"><script defer src="../../assets/language.js"></script>
+<script defer src="../../guide/reader.js"></script><script defer src="../../guide/screens.js"></script>
+</head><body><header class="reader-bar"><div class="reader-wrap">
+<a class="logo" href="../index.html"><img src="../../assets/mark.svg" alt="" width="37" height="36"><img src="../../assets/title.svg" width="107" height="20" alt="Uplink"></a>
+<nav aria-label="Site navigation"><a href="index.html">Encyclopedia</a><a href="02-story.html">Story</a><a href="09-observation.html">120 days</a><a href="12-playthrough.html">Diary</a><a href="screenshots.html">Screenshots</a></nav>
+<a class="source-link" href="../index.html#code">&lt;/&gt; Code</a>
+<div class="languages" role="group" aria-label="Language"><a lang="ru" aria-label="Русский" hreflang="ru" href="../../guide/10-review.html">RU</a><span lang="en" aria-label="English" aria-current="true">EN</span></div>
+<button type="button" class="menu-button" aria-expanded="false" aria-label="Menu" hidden>☰</button>
+</div></header>
+<main><div class="chapter"><a href="index.html">Encyclopedia</a> / Chapter 10 of 12 · Spoilers</div>
+<h1>When the newspaper gets it wrong</h1>
+<p>In Uplink, you can learn about a theft in the morning news, find a mission to track down the culprit, and later read about their arrest. So how does the same newspaper end up reporting things that never happened?</p>
+<details class="toc"><summary>On this page</summary><a href="#s0">The record that wasn&#x27;t</a><a href="#s1">Where the first day&#x27;s news comes from</a><a href="#s2">Anonymity, other people&#x27;s records, and money</a><a href="#s3">What can you believe in the newspaper?</a><a href="#s4">The writer&#x27;s last line</a></details>
+<h2 id="s0">The record that wasn&#x27;t</h2>
+<p>At 21:55 on 16 June, the newspaper looked back on the Revelation crisis. The reporter wrote that ARC had shut down and that the Faith antivirus had been released. The closing line praised Arunmor's performance on the stock market.</p>
+<blockquote>
+<p>At the time of writing, shares in Arunmor Corporation had risen to a new high.</p>
+</blockquote>
+<p>When the article appeared, the stock was at <strong>44 credits</strong>. On 1 May it had been at <strong>61</strong>. Those two prices are enough to show that the story was wrong in this run.</p>
+<figure class="quotes"><picture><source media="(max-width:640px)" srcset="market-small.svg"><img alt="Share prices for the two companies in the control run" src="market.svg"/></picture><figcaption>Share prices in credits, 24 March to 24 July. The dotted line marks the day the story ran.</figcaption></figure>
+<p>Something else odd happened on the stock market in July. ARC, which had already shut down according to the newspaper, got a new share price. It went from 56 to 57. The game was still putting a price on the company. We didn't check whether its shares were still available to buy in this run.</p>
+<p>The reason for the mismatch is simple. Share prices change once a month, but the reporter's closing line was written in advance. In another run, it might be true by pure chance.</p>
+<details class="evidence" id="code-0"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p>At 21:55 on 16 June, the newspaper published a <a href="events.html#L492">retrospective on Revelation</a>. The reporter declared that the panic had been for nothing. ARC had ceased operations, Arunmor had brought its Faith antivirus to market, and its shares had hit a new high.</p>
+<blockquote>
+<p>At the time of writing, shares in Arunmor Corporation had risen to a new high.</p>
+</blockquote>
+<p>That was the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L3012-L3020">article's closing sentence</a>. When the article appeared, Arunmor shares were trading at <strong>44 credits</strong> in the run we observed. On 1 May they had been at <strong>61</strong>. In July, ARC was still on the company list and got a new share price, even though readers had already been told it had shut down. Its shares went from 56 to 57. This check doesn't show which of its services, if any, were still available or whether you could buy its shares through the interface. It does show that the simulation continued to process the company.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Snapshot date</th>
+<th style="text-align: right;">Arunmor</th>
+<th style="text-align: right;">ARC</th>
+<th>What was happening</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Snapshot date"><a href="market.html#L2">24 March</a></td>
+<td data-label="Arunmor" style="text-align: right;">54</td>
+<td data-label="ARC" style="text-align: right;">46</td>
+<td data-label="What was happening">Start of observation</td>
+</tr>
+<tr>
+<td data-label="Snapshot date"><a href="market.html#L11">1 April</a></td>
+<td data-label="Arunmor" style="text-align: right;">47</td>
+<td data-label="ARC" style="text-align: right;">49</td>
+<td data-label="What was happening">The newspaper is already reporting on the agent's doubts</td>
+</tr>
+<tr>
+<td data-label="Snapshot date"><a href="market.html#L79">1 May</a></td>
+<td data-label="Arunmor" style="text-align: right;">61</td>
+<td data-label="ARC" style="text-align: right;">52</td>
+<td data-label="What was happening">Highest Arunmor price observed over the four months</td>
+</tr>
+<tr>
+<td data-label="Snapshot date"><a href="market.html#L142">1 June</a></td>
+<td data-label="Arunmor" style="text-align: right;">44</td>
+<td data-label="ARC" style="text-align: right;">56</td>
+<td data-label="What was happening">Before the report on the launch</td>
+</tr>
+<tr>
+<td data-label="Snapshot date"><a href="market.html#L178">16 June</a></td>
+<td data-label="Arunmor" style="text-align: right;">44</td>
+<td data-label="ARC" style="text-align: right;">56</td>
+<td data-label="What was happening">Before the retrospective, when it was published, and the next morning</td>
+</tr>
+<tr>
+<td data-label="Snapshot date"><a href="market.html#L201">1 July</a></td>
+<td data-label="Arunmor" style="text-align: right;">44</td>
+<td data-label="ARC" style="text-align: right;">57</td>
+<td data-label="What was happening">Next monthly update</td>
+</tr>
+<tr>
+<td data-label="Snapshot date"><a href="market.html#L243">24 July</a></td>
+<td data-label="Arunmor" style="text-align: right;">44</td>
+<td data-label="ARC" style="text-align: right;">57</td>
+<td data-label="What was happening">End of observation</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both companies start with a size of 50 and a growth value of 10, but they have different business focuses. Once a month, the game goes through the companies and updates their size, share price, and growth. The retrospective's last sentence is hard-coded word for word. It doesn't check the stock's price history. Our run is a counterexample to the claim that the report of a record high <strong>always</strong> reflects the market. That doesn't rule out the price hitting a record by coincidence. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L148-L159">ARC</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L287-L299">Arunmor</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/scheduler/notificationevent.cpp#L127-L154">monthly update</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/company/company.cpp#L95-L143">formula</a>.</p>
+<p>In the third run of the same <a href="09-observation.html">experiment</a>, after every step the observer looked up each company with <code>World::GetCompany</code> and read its current price with <code>GetSharePrice</code>. The observer logged the initial state, each daily snapshot, and any change in share prices or in the top story to <a href="market.html#L1">market.tsv</a>. <code>step</code> is the index of the five-minute step, <code>news_count</code> is the length of the news feed, and <code>latest</code> is the current top headline. The same headline in consecutive daily snapshots doesn't mean the story was republished. The daily table and the extended event log matched those from the previous run byte for byte. The first two runs measured only the owner's share price when particular stories appeared; this run lets us trace both stocks throughout the game.</p></div>
+</details>
+<h2 id="s1">Where the first day&#x27;s news comes from</h2>
+<p>The new agent hasn't even finished the tutorial mission, and the news feed is already reporting thefts. Some of those crimes happened before the player first logged in. By the time the player signed up, agents had already found work and companies had already taken their first losses.</p>
+<p>Later, similar jobs show up on the mission list. The same headline can describe <a href="09-observation.html#s0">two different thefts</a> at one company. Sometimes it's the wording that repeats; sometimes the crime really happens again.</p>
+<details class="evidence" id="code-1"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p>Sign up, wait for the 300 credits to be deducted, and show the first paid mission. Then open the newspaper and ask who committed those first crimes while the new agent was still learning the terminal. The game has an answer. The simulation was already running before your career began, and other agents are still being hired. At the same time, the mission list is tailored to the player's rating. The game gives you something concrete to criticize once listings start repeating and the same mission goes to a different person.</p>
+<p>Useful material includes the <a href="01-play.html">first day</a>, the <a href="03-world.html">world before login</a>, the <a href="05-contracts.html">cost of doing a job</a>, and the <a href="events.html#L1">first night's log</a>. This is an outline for a scene in the review. In the test run, the player didn't take a mission after the fee was deducted.</p></div>
+</details>
+<h2 id="s2">Anonymity, other people&#x27;s records, and money</h2>
+<p><strong>Who can you trust?</strong> The dead agent's email begins, "If you are reading this email then it means I am dead." Later, it's up to the player whether to sell a <a href="06-news.html#s4">list of agents</a> who trusted Uplink with their names.</p>
+<p><strong>Who controls your personal history?</strong> Andromeda's leader warns that your whole life is on file and that someone will rewrite it one day. A government official scoffs at the idea. Meanwhile, changing someone else's record has long been paid work for a Uplink agent.</p>
+<p><strong>Who made money from the crisis?</strong> Andromeda's leader asks how much money Arunmor stands to make. Sure enough, the newspaper soon reports that Faith has gone on sale. The two remarks show how Arunmor stood to benefit, but they don't tell us how much it made or offer proof of collusion.</p>
+<details class="evidence" id="code-2"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p><strong>On anonymity.</strong> First, the agent receives an email from a dead colleague: "If you are reading this email then it means I am dead." Later, the player is offered a chance to sell a list of people who are relying on a promise of anonymity. After the deal, the newspaper reminds readers how cautious Uplink is. It's a good opening for a discussion about a choice with a very specific price in credits. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L1491-L1505">Email</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/game/scriptlibrary.cpp#L1682-L1697">offer</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/game/scriptlibrary.cpp#L1750-L1759">news story</a>.</p>
+<p><strong>On the right to rewrite someone else's life.</strong> Andromeda's leader says through his lawyer, "Your entire life is on file, waiting for somebody to tamper with it." In the closing retrospective, an official scoffs at people's fear that someone might open their records and rewrite them. The quote ends, "Its total hysteria." The typo is in the game. If readers have already seen a mission to alter someone's personal history, they won't need the irony explained. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L2943-L2954">Statement</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L3004-L3011">official response</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/missiongenerator.cpp#L3309-L3358">what the client accepts</a>.</p>
+<p><strong>On who came out ahead.</strong> The leader asks, "Do you have any idea how much money Arunmor will make from recent events?" A few stories later, readers learn that Faith has been released as a commercial product. That's evidence that Arunmor had an interest in selling the product. The texts don't prove collusion between the two corporations or establish exactly how much profit Arunmor made. <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L2948-L2953">Question</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L3012-L3016">product announcement</a>.</p></div>
+</details>
+<h2 id="s3">What can you believe in the newspaper?</h2>
+<p>In a story about an arrest, the name and time can come from an actual event involving someone in that game world. In a story about what happened to a corporation, the whole conclusion can be the same from run to run. It helps to compare the headline with what changed outside the news feed.</p>
+<p>If a company supposedly went bust, is its server still accessible? Did its share price change? What exactly disappeared from the mission list? The answers may not line up.</p>
+<details class="evidence" id="code-3"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><div class="sc"><table>
+<thead>
+<tr>
+<th>Strong claim to test</th>
+<th>What holds up</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Strong claim to test">Thirty rivals play by the same rules</td>
+<td data-label="What holds up"><a href="03-world.html">Agents</a> do compete for work, but only five mission types have their own code paths for an attempt. The agents don't need full copies of the interface</td>
+</tr>
+<tr>
+<td data-label="Strong claim to test">Nothing happens without the protagonist</td>
+<td data-label="What holds up">In <a href="09-observation.html">one run</a>, the trial went ahead without player intervention. At certain points the script itself awards the outcome to the side the player isn't playing for</td>
+</tr>
+<tr>
+<td data-label="Strong claim to test">All the news is made up in advance</td>
+<td data-label="What holds up">The wording is prepared in advance. In <a href="events.html#L262">two arrests</a>, the times and names came from that particular game world. In other cases, as with the stock market, the entire conclusion is written in advance</td>
+</tr>
+<tr>
+<td data-label="Strong claim to test">The company went bankrupt after the attack</td>
+<td data-label="What holds up">The newspaper's line about the damage, the disappearance of a service, and the <a href="04-economy.html">share price update</a> each call for separate evidence</td>
+</tr>
+<tr>
+<td data-label="Strong claim to test">Reputation shows how well you play</td>
+<td data-label="What holds up"><a href="05-contracts.html">Uplink and Neuromancer</a> judge different aspects of what you do. Raising one rating can lower the other</td>
+</tr>
+<tr>
+<td data-label="Strong claim to test">The handwritten flowchart guarantees five different ending screens</td>
+<td data-label="What holds up"><a href="08-design.html">The document</a> labels five situations. <a href="02-story.html">In the game</a>, some of them let the player continue their career</td>
+</tr>
+</tbody>
+</table></div></div>
+</details>
+<h2 id="s4">The writer&#x27;s last line</h2>
+<p>The newspaper epilogue has one more line that no agent will see.</p>
+<blockquote>
+<p>A tear is forming in my eye ;|</p>
+</blockquote>
+<p>The developer left it for anyone who opens the script itself. It never made it into the newspaper.</p>
+<details class="evidence" id="code-4"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p>One spread in an <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/other/game%20bible%201/page03-04.jpg">early notebook</a> shows a prototype of the mission list. It can sit alongside an <a href="events.html#L44">actual mission</a> in which Introversion Software asks you to create part of a new identity. On the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/mainmenu/obituary_interface.cpp#L174-L204">obituary page</a>, the code loops through the awards and builds the string <code>(%d out of %d)</code> with 12 as the denominator. Just below it is a hidden team button. For a more personal ending, the review could close with the writer's last line after the newspaper retrospective.</p>
+<blockquote>
+<p>A tear is forming in my eye ;|</p>
+</blockquote>
+<p><a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp#L3023-L3025">A developer comment</a>. It never appears on screen.</p></div>
+</details>
+</main><footer><a href="index.html">All chapters</a>
+<a href="09-observation.html">← Chapter 09</a>
+<a href="11-archive.html">Chapter 11 →</a>
+<a href="10-review.md">Detailed notes in Markdown</a></footer></body></html>

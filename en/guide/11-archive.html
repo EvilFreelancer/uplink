@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources and version history · Uplink</title>
+<meta name="description" content="A line in Uplink can have several lives. First it appears in the writer&#x27;s draft, then in the localization file, and finally on screen. From one version to the next, both the wording and the circumstances under which the agent gets an email can change"><meta property="og:description" content="A line in Uplink can have several lives. First it appears in the writer&#x27;s draft, then in the localization file, and finally on screen. From one version to the next, both the wording and the circumstances under which the agent gets an email can change">
+<meta property="og:title" content="Sources and version history"><meta property="og:type" content="article">
+<meta property="og:image" content="https://evilfreelancer.github.io/uplink/assets/cover-en.jpg">
+<meta property="og:url" content="https://evilfreelancer.github.io/uplink/en/guide/11-archive.html">
+<link rel="canonical" href="https://evilfreelancer.github.io/uplink/en/guide/11-archive.html">
+<link rel="alternate" hreflang="ru" href="https://evilfreelancer.github.io/uplink/guide/11-archive.html"><link rel="alternate" hreflang="en" href="https://evilfreelancer.github.io/uplink/en/guide/11-archive.html">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../../assets/mark.svg">
+<link rel="stylesheet" href="../../guide/style.css"><link rel="stylesheet" href="../../guide/screens.css">
+<link rel="stylesheet" href="../../assets/language.css"><script defer src="../../assets/language.js"></script>
+<script defer src="../../guide/reader.js"></script><script defer src="../../guide/screens.js"></script>
+</head><body><header class="reader-bar"><div class="reader-wrap">
+<a class="logo" href="../index.html"><img src="../../assets/mark.svg" alt="" width="37" height="36"><img src="../../assets/title.svg" width="107" height="20" alt="Uplink"></a>
+<nav aria-label="Site navigation"><a href="index.html">Encyclopedia</a><a href="02-story.html">Story</a><a href="09-observation.html">120 days</a><a href="12-playthrough.html">Diary</a><a href="screenshots.html">Screenshots</a></nav>
+<a class="source-link" href="../index.html#code">&lt;/&gt; Code</a>
+<div class="languages" role="group" aria-label="Language"><a lang="ru" aria-label="Русский" hreflang="ru" href="../../guide/11-archive.html">RU</a><span lang="en" aria-label="English" aria-current="true">EN</span></div>
+<button type="button" class="menu-button" aria-expanded="false" aria-label="Menu" hidden>☰</button>
+</div></header>
+<main><div class="chapter"><a href="index.html">Encyclopedia</a> / Chapter 11 of 12</div>
+<h1>Sources and version history</h1>
+<p>A line in Uplink can have several lives. First it appears in the writer's draft, then in the localization file, and finally on screen. From one version to the next, both the wording and the circumstances under which the agent gets an email can change.</p>
+<details class="toc"><summary>On this page</summary><a href="#s0">How to find a line from the game</a><a href="#s1">Why agents have different names</a><a href="#s2">From the notebook to the in-game newspaper</a></details>
+<details class="evidence" id="code-intro"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p>To look up a line, start with the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt">localization file</a>. In version 10.0, some text comes from the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/plotgenerator.cpp">story</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/newsgenerator.cpp">news</a>, and <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/world/generator/missiongenerator.cpp">contract</a> generators. The surrounding code shows exactly when the player will see the line.</p></div>
+</details>
+<h2 id="s0">How to find a line from the game</h2>
+<p>In the version 1.31 string table, English and German lines appear side by side. It's a good place to look for the dead agent's email, ARC's invitation, or an explanation of why the client hasn't paid yet. The table below this section links directly to the lines.</p>
+<p>This analysis used the full Developer CD 10.0 build. A line in the old string table shows what the writers came up with, but it doesn't guarantee that the same wording will appear in the later game.</p>
+<details class="evidence" id="code-0"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p>The <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt">original strings.txt</a> is from version 1.31. It has 12,666 lines, including blank separators. The <code>en</code> tag occurs 3,005 times, <code>en*</code> 1,975 times, and <code>gr</code> 2,706 times. These mark English strings, fragments flagged as not needing translation, and German text, respectively. The developers name version 1.31 explicitly and explain the asterisk in the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/docs/language.html#L49-L67">localization guide</a>. A literal <code>\n</code> within a string marks a line break in the game.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>What to look for</th>
+<th>Go to lines</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What to look for">Subscription renewal and the dead agent's email</td>
+<td data-label="Go to lines"><a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt#L1035-L1039">1035-1039</a></td>
+</tr>
+<tr>
+<td data-label="What to look for">The list's buyer and the report on the killings</td>
+<td data-label="Go to lines"><a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt#L1045-L1066">1045-1066</a></td>
+</tr>
+<tr>
+<td data-label="What to look for">Stock market screen</td>
+<td data-label="Go to lines"><a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt#L2895-L2901">2895-2901</a></td>
+</tr>
+<tr>
+<td data-label="What to look for">Why the client hasn't paid yet</td>
+<td data-label="Go to lines"><a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt#L4185">4185</a></td>
+</tr>
+<tr>
+<td data-label="What to look for">Invitation from ARC</td>
+<td data-label="Go to lines"><a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt#L4666">4666</a></td>
+</tr>
+<tr>
+<td data-label="What to look for">Automatic send after seven days</td>
+<td data-label="Go to lines"><a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt#L4794">4794</a></td>
+</tr>
+<tr>
+<td data-label="What to look for">Verdict and retrospective</td>
+<td data-label="Go to lines"><a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt#L4991-L5000">4991-5000</a></td>
+</tr>
+<tr>
+<td data-label="What to look for">ARC's final mission</td>
+<td data-label="Go to lines"><a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt#L5121">5121</a></td>
+</tr>
+<tr>
+<td data-label="What to look for">The Micro software joke</td>
+<td data-label="Go to lines"><a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt#L5625">5625</a></td>
+</tr>
+<tr>
+<td data-label="What to look for">Rejection due to a criminal record</td>
+<td data-label="Go to lines"><a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/tools/language/strings.txt#L8204">8204</a></td>
+</tr>
+</tbody>
+</table></div></div>
+</details>
+<h2 id="s1">Why agents have different names</h2>
+<p>The game keeps separate lists of aliases, first names, and surnames. It even builds company names from parts. That's why the top-ranked agent from the <a href="12-playthrough.html">WideTest diary</a> will probably have a different name in another run.</p>
+<p>The game draws the prices and specifications for ten gateways, the desktop theme, and the names of the loading images from other resource files. No single file in this material contains the whole story.</p>
+<details class="evidence" id="code-1"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p>All seven text files were extracted from a copy of <code>data.dat</code> using the game's own resource reader. The other three <code>.txt</code> files came from <code>patch.dat</code> and <code>loading.dat</code>, with their directory paths preserved. These files supply data to the generators. None of the ten files contains the complete script. See the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/uplink/src/uplink.cpp#L1022-L1039">list of archives the game loads</a> and the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/docs/quick%20source%20tour.html#L46-L53">developers' note on the script</a>.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Files in the game resources</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Purpose">Aliases, first names, and surnames</td>
+<td data-label="Files in the game resources"><code>agentaliases.txt</code>, <code>fornames.txt</code>, <code>surnames.txt</code></td>
+</tr>
+<tr>
+<td data-label="Purpose">Company names</td>
+<td data-label="Files in the game resources"><code>companya.txt</code>, <code>companyb.txt</code></td>
+</tr>
+<tr>
+<td data-label="Purpose">Ten gateway models</td>
+<td data-label="Files in the game resources"><code>gatewaydefs.txt</code>, lines 1-25 for ALPHA, 87-98 for TRINITY</td>
+</tr>
+<tr>
+<td data-label="Purpose">In-game word list</td>
+<td data-label="Files in the game resources"><code>wordlist.txt</code></td>
+</tr>
+<tr>
+<td data-label="Purpose">Sample LAN, theme, and loading screen</td>
+<td data-label="Files in the game resources"><code>sample.txt</code>, <code>theme.txt</code>, <code>filenames.txt</code></td>
+</tr>
+</tbody>
+</table></div></div>
+</details>
+<h2 id="s2">From the notebook to the in-game newspaper</h2>
+<p>The <a href="08-design.html">early sketches</a> show which activities the creators thought were important before they even had a working interface. The early script helps explain Andromeda's motives. If you want to check a particular outcome, the <a href="12-playthrough.html">playthrough diary</a> and <a href="09-observation.html">120 days of observations</a> are more useful.</p>
+<p>The details below include the four Game Bible notebooks, Chris Delay's document, the release history, and three tables of observations. Together they let you follow an idea from the first draft to an event in a particular run.</p>
+<details class="evidence" id="code-2"><summary><span aria-hidden="true">&lt;/&gt;</span> Code and sources</summary>
+<div class="notes"><p>Original documents from the developers include the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/Installer/data/readme.txt">readme</a>, the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/Installer/data/license.txt">license shipped with the game</a>, the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/Installer/data/changes.txt">changelog</a>, and the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/Installer/data/mods.txt">modding documentation</a>. The <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/Installer/data/readme.txt#L279-L320">credits</a> list the contributors.</p>
+<p>See <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/other/revelation.doc">Chris Delay's early script</a> and the <a href="08-design.html">comparison with the game</a>. The developers' notebooks are available in a separate repository: <a href="https://github.com/EvilFreelancer/uplink-source-code/tree/0a2dca94e3e372dad33253b56bc212a1064e13c8/other/game%20bible%201">first</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/tree/0a2dca94e3e372dad33253b56bc212a1064e13c8/other/game%20bible%202">second</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/tree/0a2dca94e3e372dad33253b56bc212a1064e13c8/other/game%20bible%203">third</a>, and <a href="https://github.com/EvilFreelancer/uplink-source-code/tree/0a2dca94e3e372dad33253b56bc212a1064e13c8/other/game%20bible%204">fourth</a>. The original introductions survive for the <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/other/game%20bible%201/readme.txt">first</a>, <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/other/game%20bible%202/readme.txt">second</a>, and <a href="https://github.com/EvilFreelancer/uplink-source-code/blob/0a2dca94e3e372dad33253b56bc212a1064e13c8/other/game%20bible%204/readme.txt">fourth</a> notebooks.</p>
+<p>For this analysis we logged <a href="../../guide/archive/run/events.tsv">events</a>, <a href="../../guide/archive/run/days.tsv">daily snapshots</a>, and <a href="../../guide/archive/run/market.tsv">share prices and the top story</a>. The <a href="09-observation.html">log</a> and the <a href="10-review.html">market check</a> describe the columns and the limits of the experiment. The game's source code and archives, complete copies of the notebooks, and player profiles are not included here.</p></div>
+</details>
+</main><footer><a href="index.html">All chapters</a>
+<a href="10-review.html">← Chapter 10</a>
+<a href="12-playthrough.html">Chapter 12 →</a>
+<a href="11-archive.md">Detailed notes in Markdown</a></footer></body></html>

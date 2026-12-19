@@ -27,3 +27,6 @@ __pycache__/
 !/index.html
 !/.nojekyll
 !/assets/
+
+# English edition
+!/en/

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uplink • The story, the systems and the network</title>
+  <meta name="description" content="Inside Uplink, Introversion Software’s hacking sim. Explore the story, follow the money and see what other agents get up to over 120 in-game days.">
+  <meta name="theme-color" content="#020518">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Uplink: What happens when you take no jobs?">
+  <meta property="og:description" content="An illustrated guide to Uplink. ARC, Arunmor and 675 events over 120 in-game days.">
+  <meta property="og:url" content="https://evilfreelancer.github.io/uplink/en/">
+  <meta property="og:image" content="https://evilfreelancer.github.io/uplink/assets/cover-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Uplink: glowing routes across the network">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://evilfreelancer.github.io/uplink/en/">
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="preload" href="../assets/ubuntu-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/site.js"></script>
+  <link rel="alternate" hreflang="ru" href="https://evilfreelancer.github.io/uplink/">
+  <link rel="alternate" hreflang="en" href="https://evilfreelancer.github.io/uplink/en/">
+  <link rel="stylesheet" href="../assets/language.css">
+  <script defer src="../assets/language.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="fork" viewBox="0 0 24 24"><circle cx="5" cy="5" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="12" cy="19" r="2.5"/><path d="M5 8v1a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8m-7 4v4"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></symbol>
+</svg>
+<a class="skip" href="#chapters">Skip to chapters</a>
+<header><div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Uplink, top of page"><img src="../assets/mark.svg" alt="" width="34" height="36"><img src="../assets/title.svg" width="107" height="20" alt="Uplink"></a>
+  <nav id="menu" aria-label="Site navigation"><a href="#about">About</a><a href="#code">Code</a><a href="#story">Story</a><a href="#chapters">Encyclopedia</a><a href="#diary">Diary</a></nav>
+  <a class="git" aria-label="GitHub" href="https://github.com/EvilFreelancer/uplink"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.63 22.42c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.3 3.16 1.18a11 11 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.15c0 .31.2.66.79.55A11.5 11.5 0 0 0 12 .7Z"/></svg><span>GitHub</span><svg class="small"><use href="#external"/></svg></a>
+  <div class="languages" role="group" aria-label="Language"><a lang="ru" aria-label="Русский" hreflang="ru" href="../index.html">RU</a><span lang="en" aria-label="English" aria-current="true">EN</span></div>
+  <button class="mobile" aria-controls="menu" aria-expanded="false" aria-label="Menu" hidden><svg><path d="M2 5h16M2 10h16M2 15h16"/></svg></button>
+</div></header>
+<main>
+  <div class="stage" id="about">
+    <div class="hero wrap">
+      <div class="intro">
+        <p class="eyebrow"><span></span>Introversion Software <b>/</b> 2001</p>
+        <h1><img src="../assets/title.svg" alt="Uplink" width="537" height="96"></h1>
+        <h2>Inside the hacking sim</h2>
+        <p class="lead">Who takes the jobs you leave on the board? How does one theft change an agent’s life? Follow the story of Uplink and spend four months watching its network at work.</p>
+        <div class="actions"><a class="btn primary" href="#chapters">Read the guide <svg><use href="#arrow"/></svg></a><a class="btn" href="#story"><svg><use href="#fork"/></svg>Story paths</a></div>
+      </div>
+      <div class="network" aria-hidden="true">
+        <img src="../assets/network.webp" fetchpriority="high" width="1440" height="1120" alt="">
+        <svg class="signals" viewBox="0 0 720 560"><g><path d="M283 207 207 131H101"/><circle cx="283" cy="207" r="5"/><text x="102" y="121">ARUNMOR</text></g><g class="arc"><path d="m456 254 81 81h91"/><circle cx="456" cy="254" r="5"/><text x="547" y="325">ARC</text></g></svg>
+      </div>
+    </div>
+    <details id="code" class="wrap repos">
+      <summary id="code-title"><span aria-hidden="true">&lt;/&gt;</span> Code <small>Original source and updated port</small></summary>
+      <div class="sources">
+        <a class="source" href="https://github.com/vb6mmorpg/uplink-source-code">
+          <svg class="icon" viewBox="0 0 32 32"><path d="m10 9-7 7 7 7m12-14 7 7-7 7M19 4l-6 24"/></svg>
+          <div><small>vb6mmorpg <i>/</i> master</small><h3>Original source</h3><p>Game code from the Uplink Developer CD</p></div><svg><use href="#external"/></svg>
+        </a>
+        <a class="source port" href="https://github.com/EvilFreelancer/uplink-source-code/tree/upgrade">
+          <svg class="icon" viewBox="0 0 32 32"><path d="M7 23V9m0 12c0-9 17-2 17-12"/><circle cx="7" cy="6" r="3"/><circle cx="24" cy="6" r="3"/><circle cx="7" cy="26" r="3"/></svg>
+          <div><small>EvilFreelancer <i>/</i> upgrade</small><h3>Updated port</h3><p>CMake, SDL2, widescreen support and interface scaling</p></div><svg><use href="#external"/></svg>
+        </a>
+      </div>
+    </details>
+  </div>
+  <section id="story" class="wrap section">
+    <div class="sectionhead"><h2>Story paths</h2><a href="guide/02-story.html">Full story <svg><use href="#arrow"/></svg></a></div>
+    <p class="blurb">Uplink’s top agent is dead. Days later, an email arrives from his address. What will you do with his warning?</p>
+    <div class="branches">
+      <details class="path corp" name="branch"><summary><svg class="crest" viewBox="0 0 48 48"><path d="M2 40 24 4l22 36H10l5-8h17l-8-13-7 11H9L24 5"/></svg><span>Path 01</span><strong>ARC</strong><em>Take the corporation’s offer and put Revelation to the test.</em><b>Show endings</b></summary>
+        <div><p>In GrandTour you have 15 in-game minutes before the raid. If the outbreak spirals out of control, ARC pays you, but Uplink shuts down. Miss the deadline and Uplink disavows you for working with ARC.</p><a href="guide/02-story.html#s5">All five ARC missions <svg><use href="#arrow"/></svg></a></div>
+      </details>
+      <details class="path faith" name="branch"><summary><svg class="crest" viewBox="0 0 48 48"><path d="M24 3 43 11V23Q43 34 24 45 5 34 5 23V11ZM24 12l11 6v7l-11 10-11-10v-7ZM24 12v23M13 18l11 6 11-6"/></svg><span>Path 02</span><strong>Arunmor</strong><em>Send a copy to ARC’s rival and help develop Faith.</em><b>Show endings</b></summary>
+        <div><p>In CounterAttack, the raid stops new launches but not the outbreak already in progress. Save the network and your career continues. Fail and Uplink shuts down.</p><a href="guide/02-story.html#s4">All five Arunmor missions <svg><use href="#arrow"/></svg></a></div>
+      </details>
+      <details class="path outsider" name="branch"><summary><svg class="crest" viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="22" ry="10" transform="rotate(-35 24 24)"/><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="4"/></svg><span>No contract</span><strong>Observer</strong><em>Stay out of the fight. Keep working and follow the news.</em><b>Show ending</b></summary>
+        <div><p>In our control run the story reached its epilogue without the player completing a single special mission. The arrest of Andromeda’s leader was already in the news.</p><a href="guide/09-observation.html#s2">The story without you <svg><use href="#arrow"/></svg></a></div>
+      </details>
+    </div>
+  </section>
+  <section class="wrap section" id="chapters">
+    <div class="sectionhead"><h2>Encyclopedia</h2><a href="guide/screenshots.html">Screenshots <svg><use href="#arrow"/></svg></a></div>
+    <div class="filters" role="group" aria-label="Chapter topics" hidden><button data-show="all" aria-pressed="true">All chapters</button><button data-show="game">Mechanics</button><button data-show="story">Story and secrets</button><button data-show="research">Research</button></div>
+    <div class="chapters">
+      <a data-topic="game" href="guide/01-play.html"><span>01</span><div><h3>At the terminal</h3><p>Your first job, gateway memory, tracing and the price of a mistake.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="story" href="guide/02-story.html"><span>02</span><div><h3>The story of Uplink</h3><p>From an agent’s last email to the race between Faith and Revelation.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="game" href="guide/03-world.html"><span>03</span><div><h3>The world and its agents</h3><p>Where the jobs go and how your rivals end up behind bars.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="game" href="guide/04-economy.html"><span>04</span><div><h3>Banks and the stock market</h3><p>Why you start in debt and what moves share prices.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="game" href="guide/05-contracts.html"><span>05</span><div><h3>Contracts</h3><p>Negotiating your fee, proving you did the job and keeping two reputations in balance.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="game" href="guide/06-news.html"><span>06</span><div><h3>The news</h3><p>When a newspaper clipping is all the proof a client needs.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="story" href="guide/07-secrets.html"><span>07</span><div><h3>Easter eggs and secrets</h3><p>WarGames, hidden menus, special awards and features that didn’t make the cut.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="story" href="guide/08-design.html"><span>08</span><div><h3>Development history</h3><p>Which ideas from the 1999 sketches survived into the finished game?</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="research" href="guide/09-observation.html"><span>09</span><div><h3>120 days in Uplink</h3><p>One game, 675 events and two investigations. The player took no jobs.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="research" href="guide/10-review.html"><span>10</span><div><h3>Fact check</h3><p>Why the news reported a record high that never happened on the stock market.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="research" href="guide/11-archive.html"><span>11</span><div><h3>Sources</h3><p>Where to find a quote, check a version and read the original story outline.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="research" href="guide/12-playthrough.html"><span>12</span><div><h3>The WideTest diary</h3><p>The tutorial, a choice of employers and four outcomes tested in the engine.</p></div><svg><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="diary" class="wrap diary">
+    <div><small>Playthrough diary</small><h2>Playing as WideTest</h2><p>How a failed connection got me a job, why both sides paid me and what was left of my profile after the network collapsed.</p><a class="btn primary" href="guide/12-playthrough.html"><svg><use href="#book"/></svg>Read the diary</a></div>
+    <a class="frame" href="guide/12-playthrough.html#s3"><img src="../guide/crisis.svg" loading="lazy" alt="Map of the Revelation outbreak. Go to the events of May." width="720" height="380"></a>
+  </section>
+</main>
+<footer class="wrap"><p>An unofficial guide to Uplink. The game and screenshots belong to Introversion Software.</p><a href="guide/11-archive.html">Sources</a><a href="#top">Back to top ↑</a></footer>
+</body></html>

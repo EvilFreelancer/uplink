@@ -1,5 +1,7 @@
 # Uplink. Как устроен мир игры
 
+[English website](https://evilfreelancer.github.io/uplink/en/) · [English guide on GitHub](en/guide/README.md)
+
 [Открыть сайт](https://evilfreelancer.github.io/uplink/) · [Оригинальные исходники](https://github.com/vb6mmorpg/uplink-source-code) · [Доработанная версия](https://github.com/EvilFreelancer/uplink-source-code/tree/upgrade)
 
 Что происходит в Uplink, пока игрок не берёт заказы? В одной партии мы проследили, как агент украл исходники, а десять дней спустя другой агент получил заказ на его розыск. В той же партии газета объявила рекордную цену акций Arunmor. На бирже акция стоила 44 кредита против майского максимума в 61.
@@ -35,6 +37,17 @@
 
 Неофициальное исследование игры Introversion Software. Права на игру, её изображения и цитируемые материалы принадлежат правообладателям. Здесь нет дистрибутива, профилей игроков или полных копий материалов Developer CD.
 
-Для публикации через GitHub Pages используется `index.html` из корня ветки `main`. Серверу сборка не требуется. Для обновления глав отредактируйте основной текст в `guide/reader/NN.md` или подробный разбор в `guide/NN-*.md` и выполните `python3 guide/reader/render.py` (Python 3, Markdown 3.7 и beautifulsoup4 4.13). Сохраняйте порядок разделов второго уровня и метки рисунков. Готовые HTML-файлы входят в репозиторий. Контуры суши на иллюстрации взяты из [Natural Earth через world-atlas](https://github.com/topojson/world-atlas). Локальные файлы [Ubuntu](assets/font-license.txt) из `@fontsource/ubuntu` 5.2.5 распространяются по Ubuntu Font Licence 1.0.
+Для публикации через GitHub Pages используется `index.html` из корня ветки `main`. Серверу сборка не требуется. Русская версия находится в корне, английская в `en/`. Переключатель RU / EN ведёт на ту же страницу. При включённом JavaScript он учитывает раздел статьи и номер строки журнала.
+
+Для обновления глав отредактируйте основной текст в `guide/reader/NN.md` или подробный разбор в `guide/NN-*.md` и соответствующий перевод в `en/guide/`. Сохраняйте порядок разделов второго уровня и метки рисунков. Главные страницы `index.html` и `en/index.html` редактируются отдельно. Английские оглавление и галерея собираются из `en/guide/README.md` и `en/guide/screenshots.md`. Скриншоты и данные наблюдений общие для обеих версий.
+
+Сборка и проверка ссылок из корня репозитория (Python 3.9+, Markdown 3.7 и beautifulsoup4 4.13):
+
+```sh
+python3 guide/reader/render.py
+python3 guide/reader/check.py
+```
+
+Готовые HTML-файлы входят в репозиторий. Контуры суши на иллюстрации взяты из [Natural Earth через world-atlas](https://github.com/topojson/world-atlas). Локальные файлы [Ubuntu](assets/font-license.txt) из `@fontsource/ubuntu` 5.2.5 распространяются по Ubuntu Font Licence 1.0.
 
 В браузере поверх галереи доступны реконструкции интерфейса на CSS и SVG. В них показаны ключевые поля и фрагменты писем, а не все элементы кадра. Для сверки текста и деталей используйте "Показать снимок" или "Открыть PNG". Без JavaScript остаются исходные кадры.

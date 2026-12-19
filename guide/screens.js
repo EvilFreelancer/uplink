@@ -1,12 +1,25 @@
 // Editorial reconstructions. The original, unaltered capture stays in each figure.
 (() => {
+  const english = document.documentElement.lang === 'en';
+  const assets = new URL('.', document.currentScript.src);
+  const ui = english ? {
+    map: 'Network map', outbreak: 'Network status on 27 May',
+    diagram: 'Reconstruction', screenshot: 'In-game screenshot', open: 'Open PNG ↗',
+    show: 'Show screenshot', back: 'Show reconstruction',
+    help: 'Reconstructions enlarge key fields and email excerpts. Select "Show screenshot" to compare them with the game, or "Open PNG" for the full image.'
+  } : {
+    map: 'Карта сети', outbreak: 'Состояние сети 27 мая',
+    diagram: 'Реконструкция', screenshot: 'Игровой кадр', open: 'Открыть PNG ↗',
+    show: 'Показать снимок', back: 'Вернуть схему',
+    help: 'В реконструкциях крупнее показаны ключевые поля и фрагменты писем. Для сравнения нажмите "Показать снимок". Полный кадр доступен по ссылке "Открыть PNG".'
+  };
   const row = (key, value, style = '') => `<div class="pair ${style}"><span>${key}</span><b>${value}</b></div>`;
   const panel = (title, body) => `<div class="window"><div class="win-title">${title}</div>${body}</div>`;
   const pair = (left, right) => `<div class="twin">${left}${right}</div>`;
   const note = text => `<div class="message">${text}</div>`;
   const heading = title => `<div class="screen-title">${title}</div>`;
   const tiles = names => `<div class="tiles">${names.map(n => `<span>${n}</span>`).join('')}</div>`;
-  const map = (type, label) => `<div class="map"><img src="${type}.svg" width="720" height="380" alt="${label}"></div>`;
+  const map = (type, label) => `<div class="map"><img src="${new URL(type + '.svg', assets)}" width="720" height="380" alt="${label}"></div>`;
   const headingBar = (date, label) => `<div class="monitor"><span>${date}</span><span>${label}</span><span>◀ &nbsp;▸ &nbsp;▸▸</span></div>`;
   const list = names => `<div class="services">${names.map(n => `<div>${n}</div>`).join('')}</div>`;
   const finance = amount => panel('Financial', heading(`Balance · ${amount} credits`) + row('AccNo &nbsp; / &nbsp; Bank','Balance') + row('1222878 &nbsp; / &nbsp; 787.15.241.230', `${amount}c`, 'chosen'));
@@ -49,7 +62,7 @@
   const route = 'Gateway → Public Access Server → InterNIC → Uplink International Bank → Internal Services System';
   const screens = {
     route: () => map('route',route) + `<div class="route-key" aria-hidden="true">${route}</div>` + tiles(['Save','Load','Cancel','Connect']),
-    hub: () => headingBar('24 March 2010','Gateway') + pair(panel('Gateway',row('128.185.0.4','Uplink Test Machine') + row('128.185.0.8','Uplink Internal Services System') + row('787.15.241.230','Uplink International Bank') + row('458.615.48.651','InterNIC') + row('234.773.0.666','Uplink Public Access Server')), '<div class="mini-map">'+map('route','Карта сети')+tiles(['Disconnect'])+'</div>'),
+    hub: () => headingBar('24 March 2010','Gateway') + pair(panel('Gateway',row('128.185.0.4','Uplink Test Machine') + row('128.185.0.8','Uplink Internal Services System') + row('787.15.241.230','Uplink International Bank') + row('458.615.48.651','InterNIC') + row('234.773.0.666','Uplink Public Access Server')), '<div class="mini-map">'+map('route',ui.map)+tiles(['Disconnect'])+'</div>'),
     memory: () => memory('empty'),
     arc: () => news('25 March','Unusual hiring practices noticed by analysts','Andromeda Research Corporation, otherwise known as ARC, have been extremely busy lately. […]'),
     obituary: () => headingBar('12 April 2010','Uplink') + news('9 April','Top agent working for ARC found dead','Agent Moondawgy has been found dead in his house after an apparent suicide. […]'),
@@ -78,7 +91,7 @@
     chapter4: () => inbox('18 April · 13:54','internal@ARC.net','Warning','[…] This makes you our new enemy. […]'),
     orders: () => panel('Arunmor · 19 May',row('Tracer','10 000 credits')+row('TakeMeToYourLeader','30 000 credits')+row('ARCInfiltration','30 000 credits')),
     alert: () => mission('Arunmor','50 000','Prevent the outbreak of Revelation'),
-    redmap: () => map('crisis','Состояние сети 27 мая') + tiles(['Save','Load','Cancel','Connect']),
+    redmap: () => map('crisis',ui.outbreak) + tiles(['Save','Load','Cancel','Connect']),
     aftermath: () => `<div class="shutdown">There appears to be a serious problem<br>with our Core network service providers.<br><br>This may be the result of a virus.<br><br>We will try to restore ser<span>0 101101 010 101<br>0010 1010 001 100</span></div>`,
     reobit: () => result(crash,'25 900',1,'48 600'),
     a4: () => inbox('27 May · 12:58','internal@Arunmor.net','Arunmor has been busted',"[…] We've just been informed that Federal Agents have broken into ARCs headquarters and have arrested the staff and seized the equipment there. […]"),
@@ -89,7 +102,7 @@
     victoryobit: () => result(crash,'85 900',3,'151 200'),
   };
   const help = document.querySelector('#gallery-help');
-  if (help) help.textContent = 'В реконструкциях крупнее показаны ключевые поля и фрагменты писем. Для сравнения нажмите "Показать снимок". Полный кадр доступен по ссылке "Открыть PNG".';
+  if (help) help.textContent = ui.help;
   for (const figure of document.querySelectorAll('figure')) {
     const original = figure.querySelector('a[href$=".png"]');
     if (!original) continue;
@@ -102,14 +115,14 @@
     screen.innerHTML = `<div lang="en">${screens[key]()}</div>`;
     const tools = document.createElement('div');
     tools.className = 'screen-tools';
-    tools.innerHTML = '<span>Реконструкция</span><button type="button">Показать снимок</button><a>Открыть PNG ↗</a>';
+    tools.innerHTML = `<span>${ui.diagram}</span><button type="button">${ui.show}</button><a>${ui.open}</a>`;
     tools.querySelector('a').href = original.href;
     const toggle = tools.querySelector('button');
     toggle.addEventListener('click', () => {
       original.hidden = !original.hidden;
       screen.hidden = !original.hidden;
-      tools.firstChild.textContent = original.hidden ? 'Реконструкция' : 'Игровой кадр';
-      toggle.textContent = original.hidden ? 'Показать снимок' : 'Вернуть схему';
+      tools.firstChild.textContent = original.hidden ? ui.diagram : ui.screenshot;
+      toggle.textContent = original.hidden ? ui.show : ui.back;
       if (tools.getBoundingClientRect().top < 70) tools.scrollIntoView({block:'start'});
     });
     original.before(tools,screen);
