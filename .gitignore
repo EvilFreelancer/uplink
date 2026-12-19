@@ -22,3 +22,8 @@ __pycache__/
 !/guide/journey/engine/gui/
 /guide/journey/engine/gui/*/
 /guide/journey/engine/uplink-lab
+
+# GitHub Pages entry point and local artwork
+!/index.html
+!/.nojekyll
+!/assets/

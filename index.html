@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uplink • Сюжет, механики и жизнь сети</title>
+  <meta name="description" content="Как устроена Uplink от Introversion Software. Две сюжетные ветки, разбор экономики и агентов, дневник прохождения и 120 игровых суток наблюдений.">
+  <meta name="theme-color" content="#060d19">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Uplink. Как живёт сеть, пока Вы не берёте заказы?">
+  <meta property="og:description" content="Иллюстрированный разбор хакерского симулятора. История ARC и Arunmor, 120 игровых суток и 675 событий.">
+  <meta property="og:url" content="https://evilfreelancer.github.io/uplink/">
+  <meta property="og:image" content="https://evilfreelancer.github.io/uplink/assets/cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Uplink. Светящиеся маршруты на карте сети">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://evilfreelancer.github.io/uplink/">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="fork" viewBox="0 0 24 24"><circle cx="5" cy="5" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="12" cy="19" r="2.5"/><path d="M5 8v1a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8m-7 4v4"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></symbol>
+</svg>
+<a class="skip" href="#chapters">Перейти к главам</a>
+<header><div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Uplink, начало страницы"><img src="assets/mark.svg" alt="" width="34" height="36"><img src="assets/title.svg" width="107" height="20" alt="Uplink"></a>
+  <nav id="menu" aria-label="Разделы сайта"><a href="#about">Об игре</a><a href="#code">Исходники</a><a href="#story">Сюжет</a><a href="#chapters">Разборы</a><a href="#diary">Дневник</a></nav>
+  <a class="git" href="https://github.com/EvilFreelancer/uplink"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.63 22.42c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.3 3.16 1.18a11 11 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.15c0 .31.2.66.79.55A11.5 11.5 0 0 0 12 .7Z"/></svg>GitHub<svg class="small"><use href="#external"/></svg></a>
+  <button class="mobile" aria-controls="menu" aria-expanded="false" aria-label="Меню" hidden><svg><path d="M2 5h16M2 10h16M2 15h16"/></svg></button>
+</div></header>
+<main>
+  <div class="stage" id="about">
+    <div class="hero wrap">
+      <div class="intro">
+        <p class="eyebrow"><span></span>Introversion Software <b>/</b> 2001</p>
+        <h1><img src="assets/title.svg" alt="Uplink" width="537" height="96"></h1>
+        <h2>Хакерский симулятор изнутри</h2>
+        <p class="lead">Кто забирает заказы, пока Вы ждёте? Как одна кража меняет судьбу агента? Разбираем игру по исходному коду и записям за 120 игровых суток.</p>
+        <div class="actions"><a class="btn primary" href="#chapters">Читать разбор <svg><use href="#arrow"/></svg></a><a class="btn" href="#story"><svg><use href="#fork"/></svg>Сюжетные линии</a></div>
+      </div>
+      <div class="network" aria-hidden="true">
+        <img src="assets/network.webp" fetchpriority="high" width="1440" height="1120" alt="">
+        <svg class="signals" viewBox="0 0 720 560"><g><path d="M283 207 207 131H101"/><circle cx="283" cy="207" r="5"/><text x="102" y="121">ARUNMOR</text></g><g class="arc"><path d="m456 254 81 81h91"/><circle cx="456" cy="254" r="5"/><text x="547" y="325">ARC</text></g></svg>
+      </div>
+    </div>
+    <section id="code" class="wrap repos" aria-labelledby="code-title">
+      <h2 class="label" id="code-title">Исходный код</h2>
+      <div class="sources">
+        <a class="source" href="https://github.com/vb6mmorpg/uplink-source-code">
+          <svg class="icon" viewBox="0 0 32 32"><path d="m10 9-7 7 7 7m12-14 7 7-7 7M19 4l-6 24"/></svg>
+          <div><small>vb6mmorpg <i>/</i> master</small><h3>Оригинальные исходники</h3><p>Код игры из комплекта Uplink Developer CD</p></div><svg><use href="#external"/></svg>
+        </a>
+        <a class="source port" href="https://github.com/EvilFreelancer/uplink-source-code/tree/upgrade">
+          <svg class="icon" viewBox="0 0 32 32"><path d="M7 23V9m0 12c0-9 17-2 17-12"/><circle cx="7" cy="6" r="3"/><circle cx="24" cy="6" r="3"/><circle cx="7" cy="26" r="3"/></svg>
+          <div><small>EvilFreelancer <i>/</i> upgrade</small><h3>Доработанная версия</h3><p>Сборка на CMake и SDL2, широкие экраны и масштаб UI</p></div><svg><use href="#external"/></svg>
+        </a>
+      </div>
+    </section>
+  </div>
+  <section id="story" class="wrap section">
+    <div class="sectionhead"><h2>Сюжетные линии</h2><a href="guide/02-story.html">Вся история <svg><use href="#arrow"/></svg></a></div>
+    <p class="blurb">Лучший агент Uplink погиб. Спустя несколько дней приходит письмо с его адреса. Что делать с предупреждением?</p>
+    <div class="branches">
+      <details class="path corp" name="branch"><summary><svg class="crest" viewBox="0 0 48 48"><path d="M2 40 24 4l22 36H10l5-8h17l-8-13-7 11H9L24 5"/></svg><span>Ветка 01</span><strong>ARC</strong><em>Принять предложение корпорации и испытать Revelation.</em><b>Показать исходы</b></summary>
+        <div><p>В GrandTour у агента 15 игровых минут до рейда. Если вирус выходит из-под контроля, ARC засчитывает задание, но Uplink закрывается. Если агент не успел, его лишают статуса за работу на ARC.</p><a href="guide/02-story.html#s5">Все пять заданий ARC <svg><use href="#arrow"/></svg></a></div>
+      </details>
+      <details class="path faith" name="branch"><summary><svg class="crest" viewBox="0 0 48 48"><path d="M24 3 43 11V23Q43 34 24 45 5 34 5 23V11ZM24 12l11 6v7l-11 10-11-10v-7ZM24 12v23M13 18l11 6 11-6"/></svg><span>Ветка 02</span><strong>Arunmor</strong><em>Передать копию программы сопернику ARC и помочь проекту Faith.</em><b>Показать исходы</b></summary>
+        <div><p>В CounterAttack рейд останавливает новые запуски, но не текущую вспышку. Если сеть спасена, агент продолжает карьеру. Если нет, Uplink закрывается.</p><a href="guide/02-story.html#s4">Все пять заданий Arunmor <svg><use href="#arrow"/></svg></a></div>
+      </details>
+      <details class="path outsider" name="branch"><summary><svg class="crest" viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="22" ry="10" transform="rotate(-35 24 24)"/><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="4"/></svg><span>Без контракта</span><strong>Наблюдатель</strong><em>Не выбирать сторону. Продолжить работу и следить за газетой.</em><b>Показать исход</b></summary>
+        <div><p>В контрольной партии сюжет сам дошёл до эпилога. Игрок не выполнил ни одного особого контракта, но в новостях уже обсуждали арест лидера Andromeda.</p><a href="guide/09-observation.html#s2">Хроника без участия игрока <svg><use href="#arrow"/></svg></a></div>
+      </details>
+    </div>
+  </section>
+  <section class="wrap section" id="chapters">
+    <div class="sectionhead"><h2>Разборы игры</h2><a href="guide/screenshots.html">Скриншоты <svg><use href="#arrow"/></svg></a></div>
+    <div class="filters" role="group" aria-label="Темы глав" hidden><button data-show="all" aria-pressed="true">Все главы</button><button data-show="game">Механики</button><button data-show="story">Сюжет и секреты</button><button data-show="research">Исследование</button></div>
+    <div class="chapters">
+      <a data-topic="game" href="guide/01-play.html"><span>01</span><div><h3>За терминалом</h3><p>Первый заказ, память шлюза, трассировка и цена ошибки.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="story" href="guide/02-story.html"><span>02</span><div><h3>Сюжет Uplink</h3><p>От последнего письма агента до противостояния Faith и Revelation.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="game" href="guide/03-world.html"><span>03</span><div><h3>Мир и агенты</h3><p>Куда уходят заказы и как конкуренты попадают за решётку.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="game" href="guide/04-economy.html"><span>04</span><div><h3>Банки и биржа</h3><p>Откуда берётся стартовый долг и кто меняет котировки акций.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="game" href="guide/05-contracts.html"><span>05</span><div><h3>Контракты</h3><p>Переговоры, доказательства выполнения и две шкалы репутации.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="game" href="guide/06-news.html"><span>06</span><div><h3>Новости</h3><p>Когда газетная вырезка заменяет отчёт перед заказчиком.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="story" href="guide/07-secrets.html"><span>07</span><div><h3>Пасхалки и тайники</h3><p>WarGames, секретное меню, награды и следы вырезанных механик.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="story" href="guide/08-design.html"><span>08</span><div><h3>История разработки</h3><p>Что от первых эскизов 1999 года осталось в готовой игре.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="research" href="guide/09-observation.html"><span>09</span><div><h3>120 игровых суток</h3><p>Одна партия без заказов игрока. 675 событий и два расследования.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="research" href="guide/10-review.html"><span>10</span><div><h3>Проверка фактов</h3><p>Почему газета сообщила о рекорде, которого не было на бирже.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="research" href="guide/11-archive.html"><span>11</span><div><h3>Источники</h3><p>Где найти реплику, проверить версию и прочитать сценарий.</p></div><svg><use href="#arrow"/></svg></a>
+      <a data-topic="research" href="guide/12-playthrough.html"><span>12</span><div><h3>Дневник WideTest</h3><p>Учебное задание, выбор работодателя и четыре исхода на стенде.</p></div><svg><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="diary" class="wrap diary">
+    <div><small>Дневник прохождения</small><h2>Партия WideTest</h2><p>Как отказ в соединении принёс мне работу, почему я получила деньги от обеих сторон и что осталось от профиля после краха сети.</p><a class="btn primary" href="guide/12-playthrough.html"><svg><use href="#book"/></svg>Открыть дневник</a></div>
+    <a class="frame" href="guide/12-playthrough.html#s3"><img src="guide/journey/redmap.png" loading="lazy" alt="Карта сети во время вспышки Revelation. Перейти к событиям мая" width="1920" height="1080"></a>
+  </section>
+</main>
+<footer class="wrap"><p>Неофициальное исследование Uplink. Игра и кадры из неё принадлежат Introversion Software.</p><a href="guide/11-archive.html">Источники</a><a href="#top">Наверх ↑</a></footer>
+</body></html>

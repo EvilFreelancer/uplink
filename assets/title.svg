@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 537 96" fill-rule="evenodd">
+  <defs>
+    <linearGradient id="ice" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff"/><stop offset=".42" stop-color="#effaff"/><stop offset="1" stop-color="#94daff"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(13 1) skewX(-8)" fill="url(#ice)">
+    <path d="M0 0H25V69L29 73H63L67 69V0H92V79L77 94H15L0 79Z"/>
+    <path d="M104 0H182L195 13V52L182 65H129V94H104ZM129 21V44H166L170 40V25L166 21Z"/>
+    <path d="M207 0H232V72H283V94H207Z"/>
+    <path d="M294 0H319V94H294Z"/>
+    <path d="M332 0H357L400 56V0H424V94H400L356 38V94H332Z"/>
+    <path d="M437 0H462V36H471L495 0H523L492 46L523 94H494L471 58H462V94H437Z"/>
+  </g>
+</svg>
