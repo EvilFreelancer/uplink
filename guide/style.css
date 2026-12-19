@@ -47,7 +47,6 @@ details{font-size:16px;border:1px solid #3055aa;background:linear-gradient(#0b20
 .reader-wrap{width:min(1176px,88%);min-height:76px;margin:auto;justify-content:space-between;font:500 15px/1.45 Ubuntu,Arial,sans-serif}
 .reader-bar a{text-decoration:none;color:#f2f6ff}
 .reader-bar a:hover{color:var(--accent)}
-.logo{gap:10px}
 .reader-bar nav{gap:clamp(16px,2.4vw,36px)}
 .source-link,.menu-button{padding:9px 16px;border:1px solid #6584d5;background:#00062c66;color:white;border-radius:2px;white-space:nowrap}
 .menu-button{cursor:pointer;display:none;font:20px/1 Ubuntu,Arial,sans-serif;padding:9px}
@@ -95,8 +94,8 @@ footer a:last-child{margin-left:auto}
  .reader-bar:has(.menu-button[hidden]){position:static;padding-top:10px}
 }
 @media(max-width:690px){
- .chapter{margin-top:1.4em;font-size:13px}.logo{gap:7px}.logo img:first-child{width:27px}.logo img:last-child{width:90px}
- .reader-wrap{width:89%}.routes a{font-size:14px;padding:7px 10px}.routes{gap:7px}
+ .chapter{margin-top:1.4em;font-size:13px}
+ .routes a{font-size:14px;padding:7px 10px}.routes{gap:7px}
  .notes{font-size:15px}.notes .ref{font-size:14px}
  footer{gap:12px 18px}footer a:last-child{margin-left:0}
  .sc table,.sc tbody,.sc td,.sc tr{display:block;min-width:0}
